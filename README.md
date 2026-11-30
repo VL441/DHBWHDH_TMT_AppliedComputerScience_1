@@ -1,6 +1,6 @@
 # DHBW Heidenheim Mechatronic Lecture 
 
-Lecture working material
+Applied Computer Science 1 lecture working material
 
 ## Description
 
