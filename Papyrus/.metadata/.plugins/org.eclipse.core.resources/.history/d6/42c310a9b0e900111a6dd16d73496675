@@ -1,0 +1,60 @@
+/* First CPP program.
+ *
+ */
+
+// header file includes
+#include <iostream>
+#include <vector>
+#include<limits>
+
+// namespace handling
+using namespace std;
+using std::cin;
+using InputNumber = int;
+using StringVector = std::vector<std::string>;
+
+/*
+ * Main entry function of application
+ */
+int main() {
+
+	int applicationQuitId = 0;
+	InputNumber userInput;
+	StringVector quitMessage;
+
+	quitMessage.push_back("Good");
+	quitMessage.push_back("Bye !!!");
+
+	// program loop
+	while (1) {
+
+		// user input
+		cout << "Compute a^2 for a =? ";
+	    cin >> userInput;
+	    if (cin.fail()) {
+	        cin.clear();
+	        cin.sync();
+	        cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+	        continue;
+	    }
+
+    	// computation
+    	int b = userInput * userInput; 	// b = a^2
+
+    	// output a^2
+    	std::cout << userInput << "^2 = " << b << "\n";
+
+    	// End loop
+	    if (userInput == -1) {
+	        break;
+	    }
+	}
+
+	// Final message
+	for (const string& s : quitMessage) {
+		cout << s << "  ";
+	  }
+
+	// application end with numerical indication
+	return applicationQuitId;
+}

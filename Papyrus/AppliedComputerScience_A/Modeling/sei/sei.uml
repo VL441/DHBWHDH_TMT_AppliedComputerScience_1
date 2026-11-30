@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:SoftwareEngineering="http:///schemas/SoftwareEngineering/_OYV7wCRXEfGjcpBTU_5ahQ/9" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:standard="http://www.eclipse.org/uml2/5.0.0/UML/Profile/Standard" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xsi:schemaLocation="http:///schemas/SoftwareEngineering/_OYV7wCRXEfGjcpBTU_5ahQ/9 /org.dhbw.course.sei.uml.profile/sei.profile.uml#_OYWi0CRXEfGjcpBTU_5ahQ">
+  <uml:Model xmi:id="_6vtCMB4JEfGBdLUhSsdLcg" name="sei">
+    <packageImport xmi:type="uml:PackageImport" xmi:id="_6yuhAB4JEfGBdLUhSsdLcg">
+      <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+    </packageImport>
+    <packagedElement xmi:type="uml:Class" xmi:id="_-5fiEB4JEfGBdLUhSsdLcg" name="Req_1"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_x__DkB4KEfGBdLUhSsdLcg" name="AdsB_System"/>
+    <packagedElement xmi:type="uml:Realization" xmi:id="_4a1AEB4KEfGBdLUhSsdLcg" client="_x__DkB4KEfGBdLUhSsdLcg" supplier="_-5fiEB4JEfGBdLUhSsdLcg"/>
+    <packagedElement xmi:type="uml:Package" xmi:id="_2ytWQB4LEfGBdLUhSsdLcg" name="Package7"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_1CsQMCRYEfGjcpBTU_5ahQ" name="Class8"/>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_6ypogB4JEfGBdLUhSsdLcg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_6ypogR4JEfGBdLUhSsdLcg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/uml2/5.0.0/UML/Profile/Standard#/"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://UML_PROFILES/Standard.profile.uml#_0"/>
+    </profileApplication>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_6ypogh4JEfGBdLUhSsdLcg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_QPttECRXEfGjcpBTU_5ahQ" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QPttESRXEfGjcpBTU_5ahQ" key="Version" value="0.0.10"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QPttEiRXEfGjcpBTU_5ahQ" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QPttEyRXEfGjcpBTU_5ahQ" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QPttFCRXEfGjcpBTU_5ahQ" key="Date" value="2026-03-20"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QPttFSRXEfGjcpBTU_5ahQ" key="Author" value="vl"/>
+      </eAnnotations>
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_6yqPkB4JEfGBdLUhSsdLcg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="/org.dhbw.course.sei.uml.profile/sei.profile.uml#_OYWi0CRXEfGjcpBTU_5ahQ"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="/org.dhbw.course.sei.uml.profile/sei.profile.uml#_U_SJ8B4JEfGBdLUhSsdLcg"/>
+    </profileApplication>
+  </uml:Model>
+  <SoftwareEngineering:Req xmi:id="_Ky9qcB4KEfGBdLUhSsdLcg" ReqID="1000" ReqText="The ADS-B system shall be able to receive on 1090MHz" base_Class="_-5fiEB4JEfGBdLUhSsdLcg"/>
+  <standard:Derive xmi:id="_8VTRkB4KEfGBdLUhSsdLcg" base_Abstraction="_4a1AEB4KEfGBdLUhSsdLcg"/>
+  <SoftwareEngineering:TestCase xmi:id="_3y2DoCRYEfGjcpBTU_5ahQ" base_Class="_1CsQMCRYEfGjcpBTU_5ahQ"/>
+</xmi:XMI>

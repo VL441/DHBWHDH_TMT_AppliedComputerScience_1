@@ -1,0 +1,65 @@
+cmake_minimum_required(VERSION 3.10)
+project(ads-boost VERSION 0.1 DESCRIPTION "Decoder for ADS-B")
+set (CMAKE_CXX_STANDARD 20)
+
+set(Boost_INCLUDE_DIR C:/local/boost_1_88_0)
+
+include_directories(${Boost_INCLUDE_DIR})
+include_directories(C:/msys64/mingw64/include)
+
+# -- Library ---------------------
+
+add_library(ads_boostl 
+	STATIC
+	./src/adsb_message.cpp )
+
+target_compile_options(ads_boostl 
+	PUBLIC 
+	-g -Wall -pedantic )
+target_link_directories(ads_boostl 
+	PUBLIC 
+	./src /usr/local/lib)
+
+add_executable(ads-boost 
+	./src/adsb_main.cpp )
+ 
+add_dependencies(
+	ads-boost ads_boostl )
+
+target_compile_options(ads-boost 
+	PUBLIC 
+	-std=c++17 
+	-g 
+	-Wall 
+	-pedantic )
+
+# -- ads-boost ---------------------
+
+target_link_libraries(ads-boost 
+	PUBLIC  
+	ads_boostl  
+	z m pthread stdc++ ${USOCKETS_OBJECT_FILES} )
+
+
+# -- Unit/Coverage ---------------------
+
+add_executable(ads-boost-tst 
+	./src/adsb_main.cpp 
+	./src/adsb_message.cpp 
+	src/adsb_message_test.cpp
+) 
+target_compile_options(ads-boost-tst 
+	PUBLIC
+	-DGTEST 
+	-std=c++17 
+	-Wall 
+	-pedantic
+ 	-ftest-coverage
+	-fprofile-arcs )
+
+target_link_libraries(ads-boost-tst 
+	PUBLIC  
+	C:/msys64/mingw64/lib/libgtest.a
+	gcov
+	z m pthread stdc++ ${USOCKETS_OBJECT_FILES}
+)

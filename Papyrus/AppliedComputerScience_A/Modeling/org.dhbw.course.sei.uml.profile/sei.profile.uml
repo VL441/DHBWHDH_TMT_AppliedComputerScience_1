@@ -1,0 +1,1880 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Profile xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_U_SJ8B4JEfGBdLUhSsdLcg" name="SoftwareEngineering" metaclassReference="_okf2AB4JEfGBdLUhSsdLcg _FlHaoB4MEfGBdLUhSsdLcg _PephMCChEfGrV7t5cRX5cA _PeqvUCChEfGrV7t5cRX5cA _PerWYCChEfGrV7t5cRX5cA _YcPR0CCiEfGfifRraMB5xA _YcQf8CCiEfGfifRraMB5xA _VJREACL5EfGPbtlY7hhYIA">
+  <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_xyqOsR4JEfGBdLUhSsdLcg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_5nnt4B4LEfGBdLUhSsdLcg" source="PapyrusVersion">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_5nnt4R4LEfGBdLUhSsdLcg" key="Version" value="0.0.0"/>
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_5nnt4h4LEfGBdLUhSsdLcg" key="Comment" value="&lt;undefined>"/>
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_5nnt4x4LEfGBdLUhSsdLcg" key="Copyright" value=""/>
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_5nnt5B4LEfGBdLUhSsdLcg" key="Date" value=""/>
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_5nnt5R4LEfGBdLUhSsdLcg" key="Author" value="&lt;undefined>"/>
+    </eAnnotations>
+    <contents xmi:type="ecore:EPackage" xmi:id="_VmLdUD4zEfGaz5_sq8Pv8Q" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_VmJoID4zEfGaz5_sq8Pv8Q/19" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VmN5kD4zEfGaz5_sq8Pv8Q" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_VmN5kT4zEfGaz5_sq8Pv8Q" key="Version" value="0.0.20"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_VmN5kj4zEfGaz5_sq8Pv8Q" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_VmN5kz4zEfGaz5_sq8Pv8Q" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_VmN5lD4zEfGaz5_sq8Pv8Q" key="Date" value="2026-04-22"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_VmN5lT4zEfGaz5_sq8Pv8Q" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VmLdUT4zEfGaz5_sq8Pv8Q" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VmLdUj4zEfGaz5_sq8Pv8Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_VmLdUz4zEfGaz5_sq8Pv8Q" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_VmLdVT4zEfGaz5_sq8Pv8Q" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VmLdVz4zEfGaz5_sq8Pv8Q" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_VmLdWT4zEfGaz5_sq8Pv8Q" name="Satisfied" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Boolean"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_VmLdWz4zEfGaz5_sq8Pv8Q" name="RType" ordered="false" lowerBound="1" eType="_VmLdXT4zEfGaz5_sq8Pv8Q"/>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EEnum" xmi:id="_VmLdXT4zEfGaz5_sq8Pv8Q" name="ReqType">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VmLdXj4zEfGaz5_sq8Pv8Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_mYJbID4yEfGaz5_sq8Pv8Q"/>
+        <eLiterals xmi:type="ecore:EEnumLiteral" xmi:id="_VmLdXz4zEfGaz5_sq8Pv8Q" name="NoneFunctional"/>
+        <eLiterals xmi:type="ecore:EEnumLiteral" xmi:id="_VmLdYD4zEfGaz5_sq8Pv8Q" name="Functional" value="1"/>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VmLdYT4zEfGaz5_sq8Pv8Q" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VmLdYj4zEfGaz5_sq8Pv8Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_VmLdYz4zEfGaz5_sq8Pv8Q" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VmLdZT4zEfGaz5_sq8Pv8Q" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VmLdZz4zEfGaz5_sq8Pv8Q" name="Hardware">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VmLdaD4zEfGaz5_sq8Pv8Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_RUUpYCChEfGrV7t5cRX5cA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VmLdaT4zEfGaz5_sq8Pv8Q" name="base_Component" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Component"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VmLdaz4zEfGaz5_sq8Pv8Q" name="base_PartDecomposition" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//PartDecomposition"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VmLdbT4zEfGaz5_sq8Pv8Q" name="base_ComponentRealization" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//ComponentRealization"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VmLdbz4zEfGaz5_sq8Pv8Q" name="base_Association" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Association"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VmLdcT4zEfGaz5_sq8Pv8Q" name="base_AssociationClass" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//AssociationClass"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VmLdcz4zEfGaz5_sq8Pv8Q" name="System">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VmLddD4zEfGaz5_sq8Pv8Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_ClMQQCIGEfG3qeJLAfqBSw"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_VmLddT4zEfGaz5_sq8Pv8Q" name="SystemDescription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VmLddz4zEfGaz5_sq8Pv8Q" name="TestCase">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VmLdeD4zEfGaz5_sq8Pv8Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_KJ068CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VmLdeT4zEfGaz5_sq8Pv8Q" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_VmLdez4zEfGaz5_sq8Pv8Q" name="TestId" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_VmLdfT4zEfGaz5_sq8Pv8Q" name="TestDecsription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VmLdfz4zEfGaz5_sq8Pv8Q" name="Satisfy">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VmLdgD4zEfGaz5_sq8Pv8Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_SEqDgCL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VmLdgT4zEfGaz5_sq8Pv8Q" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VmLdgz4zEfGaz5_sq8Pv8Q" name="Verify">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VmLdhD4zEfGaz5_sq8Pv8Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YpGn8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VmLdhT4zEfGaz5_sq8Pv8Q" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VmLdhz4zEfGaz5_sq8Pv8Q" name="Derive">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VmLdiD4zEfGaz5_sq8Pv8Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_g1Pi8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VmLdiT4zEfGaz5_sq8Pv8Q" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VmLdiz4zEfGaz5_sq8Pv8Q" name="Trace">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VmLdjD4zEfGaz5_sq8Pv8Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_I17D8CR2EfGypJDCYMhY8g"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VmLdjT4zEfGaz5_sq8Pv8Q" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_VmLdjz4zEfGaz5_sq8Pv8Q" name="Description" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VmLdkT4zEfGaz5_sq8Pv8Q" name="Abstraction">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VmLdkj4zEfGaz5_sq8Pv8Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_xZQGICj_EfGMNMn9ZYmpDg"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VmLdkz4zEfGaz5_sq8Pv8Q" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VmLdlT4zEfGaz5_sq8Pv8Q" name="Occurance">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VmLdlj4zEfGaz5_sq8Pv8Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_2kL58Cj_EfGMNMn9ZYmpDg"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VmLdlz4zEfGaz5_sq8Pv8Q" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VmLdmT4zEfGaz5_sq8Pv8Q" name="Node">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VmLdmj4zEfGaz5_sq8Pv8Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_vu-OQCkCEfGODKHAOqQWuA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VmLdmz4zEfGaz5_sq8Pv8Q" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VmLdnT4zEfGaz5_sq8Pv8Q" name="Node_NoneSuperior">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VmLdnj4zEfGaz5_sq8Pv8Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_wMCkwCkCEfGODKHAOqQWuA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VmLdnz4zEfGaz5_sq8Pv8Q" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VmLdoT4zEfGaz5_sq8Pv8Q" name="Node_Superior">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VmLdoj4zEfGaz5_sq8Pv8Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_wuwQQCkCEfGODKHAOqQWuA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VmLdoz4zEfGaz5_sq8Pv8Q" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_i6N_4D4rEfGThtBf2eSSFA" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_i6NY0D4rEfGThtBf2eSSFA/18" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_i6POCz4rEfGThtBf2eSSFA" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_i6PODD4rEfGThtBf2eSSFA" key="Version" value="0.0.19"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_i6PODT4rEfGThtBf2eSSFA" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_i6PODj4rEfGThtBf2eSSFA" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_i6PODz4rEfGThtBf2eSSFA" key="Date" value="2026-04-22"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_i6POED4rEfGThtBf2eSSFA" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_i6N_4T4rEfGThtBf2eSSFA" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_i6N_4j4rEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_i6N_4z4rEfGThtBf2eSSFA" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_i6N_5T4rEfGThtBf2eSSFA" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_i6N_5z4rEfGThtBf2eSSFA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_i6N_6T4rEfGThtBf2eSSFA" name="Satisfied" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Boolean"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_i6N_6z4rEfGThtBf2eSSFA" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_i6N_7D4rEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_i6N_7T4rEfGThtBf2eSSFA" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_i6N_7z4rEfGThtBf2eSSFA" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_i6N_8T4rEfGThtBf2eSSFA" name="Hardware">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_i6N_8j4rEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_RUUpYCChEfGrV7t5cRX5cA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_i6N_8z4rEfGThtBf2eSSFA" name="base_Component" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Component"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_i6N_9T4rEfGThtBf2eSSFA" name="base_PartDecomposition" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//PartDecomposition"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_i6N_9z4rEfGThtBf2eSSFA" name="base_ComponentRealization" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//ComponentRealization"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_i6N_-T4rEfGThtBf2eSSFA" name="base_Association" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Association"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_i6N_-z4rEfGThtBf2eSSFA" name="base_AssociationClass" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//AssociationClass"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_i6N__T4rEfGThtBf2eSSFA" name="System">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_i6N__j4rEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_ClMQQCIGEfG3qeJLAfqBSw"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_i6N__z4rEfGThtBf2eSSFA" name="SystemDescription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_i6OAAT4rEfGThtBf2eSSFA" name="TestCase">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_i6OAAj4rEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_KJ068CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_i6OAAz4rEfGThtBf2eSSFA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_i6OABT4rEfGThtBf2eSSFA" name="TestId" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_i6OABz4rEfGThtBf2eSSFA" name="TestDecsription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_i6OACT4rEfGThtBf2eSSFA" name="Satisfy">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_i6OACj4rEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_SEqDgCL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_i6OACz4rEfGThtBf2eSSFA" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_i6OADT4rEfGThtBf2eSSFA" name="Verify">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_i6OADj4rEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YpGn8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_i6OADz4rEfGThtBf2eSSFA" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_i6OAET4rEfGThtBf2eSSFA" name="Derive">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_i6OAEj4rEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_g1Pi8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_i6OAEz4rEfGThtBf2eSSFA" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_i6OAFT4rEfGThtBf2eSSFA" name="Trace">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_i6OAFj4rEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_I17D8CR2EfGypJDCYMhY8g"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_i6OAFz4rEfGThtBf2eSSFA" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_i6OAGT4rEfGThtBf2eSSFA" name="Description" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_i6OAGz4rEfGThtBf2eSSFA" name="Abstraction">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_i6OAHD4rEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_xZQGICj_EfGMNMn9ZYmpDg"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_i6OAHT4rEfGThtBf2eSSFA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_i6OAHz4rEfGThtBf2eSSFA" name="Occurance">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_i6OAID4rEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_2kL58Cj_EfGMNMn9ZYmpDg"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_i6OAIT4rEfGThtBf2eSSFA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_i6OAIz4rEfGThtBf2eSSFA" name="Node">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_i6OAJD4rEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_vu-OQCkCEfGODKHAOqQWuA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_i6OAJT4rEfGThtBf2eSSFA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_i6OAJz4rEfGThtBf2eSSFA" name="Node_NoneSuperior">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_i6OAKD4rEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_wMCkwCkCEfGODKHAOqQWuA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_i6OAKT4rEfGThtBf2eSSFA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_i6OAKz4rEfGThtBf2eSSFA" name="Node_Superior">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_i6OALD4rEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_wuwQQCkCEfGODKHAOqQWuA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_i6OALT4rEfGThtBf2eSSFA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_Prd98D4pEfGThtBf2eSSFA" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_Pra6oD4pEfGThtBf2eSSFA/17" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_PrhBQD4pEfGThtBf2eSSFA" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_PrhBQT4pEfGThtBf2eSSFA" key="Version" value="0.0.18"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_PrhBQj4pEfGThtBf2eSSFA" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_PrhBQz4pEfGThtBf2eSSFA" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_PrhBRD4pEfGThtBf2eSSFA" key="Date" value="2026-04-22"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_PrhBRT4pEfGThtBf2eSSFA" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Prd98T4pEfGThtBf2eSSFA" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Prd98j4pEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Prd98z4pEfGThtBf2eSSFA" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Prd99T4pEfGThtBf2eSSFA" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Prd99z4pEfGThtBf2eSSFA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Prd9-T4pEfGThtBf2eSSFA" name="Satisfied" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Boolean"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Prd9-z4pEfGThtBf2eSSFA" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Prd9_D4pEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Prd9_T4pEfGThtBf2eSSFA" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Prd9_z4pEfGThtBf2eSSFA" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Prd-AT4pEfGThtBf2eSSFA" name="Hardware">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Prd-Aj4pEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_RUUpYCChEfGrV7t5cRX5cA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Prd-Az4pEfGThtBf2eSSFA" name="base_Component" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Component"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Prd-BT4pEfGThtBf2eSSFA" name="base_PartDecomposition" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//PartDecomposition"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Prd-Bz4pEfGThtBf2eSSFA" name="base_ComponentRealization" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//ComponentRealization"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Prd-CT4pEfGThtBf2eSSFA" name="base_Association" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Association"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Prd-Cz4pEfGThtBf2eSSFA" name="base_AssociationClass" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//AssociationClass"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Prd-DT4pEfGThtBf2eSSFA" name="System">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Prd-Dj4pEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_ClMQQCIGEfG3qeJLAfqBSw"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Prd-Dz4pEfGThtBf2eSSFA" name="SystemDescription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Prd-ET4pEfGThtBf2eSSFA" name="TestCase">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Prd-Ej4pEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_KJ068CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Prd-Ez4pEfGThtBf2eSSFA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Prd-FT4pEfGThtBf2eSSFA" name="TestId" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Prd-Fz4pEfGThtBf2eSSFA" name="TestDecsription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Prd-GT4pEfGThtBf2eSSFA" name="Satisfy">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Prd-Gj4pEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_SEqDgCL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Prd-Gz4pEfGThtBf2eSSFA" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Prd-HT4pEfGThtBf2eSSFA" name="Verify">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Prd-Hj4pEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YpGn8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Prd-Hz4pEfGThtBf2eSSFA" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Prd-IT4pEfGThtBf2eSSFA" name="Derive">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Prd-Ij4pEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_g1Pi8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Prd-Iz4pEfGThtBf2eSSFA" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Prd-JT4pEfGThtBf2eSSFA" name="Trace">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Prd-Jj4pEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_I17D8CR2EfGypJDCYMhY8g"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Prd-Jz4pEfGThtBf2eSSFA" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Prd-KT4pEfGThtBf2eSSFA" name="Description" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Prd-Kz4pEfGThtBf2eSSFA" name="Abstraction">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Prd-LD4pEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_xZQGICj_EfGMNMn9ZYmpDg"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Prd-LT4pEfGThtBf2eSSFA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Prd-Lz4pEfGThtBf2eSSFA" name="Occurance">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Prd-MD4pEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_2kL58Cj_EfGMNMn9ZYmpDg"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Prd-MT4pEfGThtBf2eSSFA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Prd-Mz4pEfGThtBf2eSSFA" name="Node">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Prd-ND4pEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_vu-OQCkCEfGODKHAOqQWuA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Prd-NT4pEfGThtBf2eSSFA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Prd-Nz4pEfGThtBf2eSSFA" name="Node_NoneSuperior">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Prd-OD4pEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_wMCkwCkCEfGODKHAOqQWuA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Prd-OT4pEfGThtBf2eSSFA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Prd-Oz4pEfGThtBf2eSSFA" name="Node_Superior">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Prd-PD4pEfGThtBf2eSSFA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_wuwQQCkCEfGODKHAOqQWuA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Prd-PT4pEfGThtBf2eSSFA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_05CO8D20EfGIEcaV3rMQ6Q" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_05Bn4D20EfGIEcaV3rMQ6Q/16" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_05EEJj20EfGIEcaV3rMQ6Q" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_05EEJz20EfGIEcaV3rMQ6Q" key="Version" value="0.0.17"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_05EEKD20EfGIEcaV3rMQ6Q" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_05EEKT20EfGIEcaV3rMQ6Q" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_05EEKj20EfGIEcaV3rMQ6Q" key="Date" value="2026-04-21"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_05EEKz20EfGIEcaV3rMQ6Q" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_05C2AD20EfGIEcaV3rMQ6Q" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_05C2AT20EfGIEcaV3rMQ6Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_05C2Aj20EfGIEcaV3rMQ6Q" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_05C2BD20EfGIEcaV3rMQ6Q" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_05C2Bj20EfGIEcaV3rMQ6Q" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_05C2CD20EfGIEcaV3rMQ6Q" name="Satisfied" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Boolean"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_05C2Cj20EfGIEcaV3rMQ6Q" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_05C2Cz20EfGIEcaV3rMQ6Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_05C2DD20EfGIEcaV3rMQ6Q" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_05C2Dj20EfGIEcaV3rMQ6Q" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_05C2ED20EfGIEcaV3rMQ6Q" name="Hardware">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_05C2ET20EfGIEcaV3rMQ6Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_RUUpYCChEfGrV7t5cRX5cA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_05C2Ej20EfGIEcaV3rMQ6Q" name="base_Component" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Component"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_05C2FD20EfGIEcaV3rMQ6Q" name="base_PartDecomposition" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//PartDecomposition"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_05C2Fj20EfGIEcaV3rMQ6Q" name="base_ComponentRealization" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//ComponentRealization"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_05C2GD20EfGIEcaV3rMQ6Q" name="base_Association" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Association"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_05C2Gj20EfGIEcaV3rMQ6Q" name="base_AssociationClass" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//AssociationClass"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_05C2HD20EfGIEcaV3rMQ6Q" name="System">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_05C2HT20EfGIEcaV3rMQ6Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_ClMQQCIGEfG3qeJLAfqBSw"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_05C2Hj20EfGIEcaV3rMQ6Q" name="SystemDescription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_05C2ID20EfGIEcaV3rMQ6Q" name="TestCase">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_05C2IT20EfGIEcaV3rMQ6Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_KJ068CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_05C2Ij20EfGIEcaV3rMQ6Q" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_05C2JD20EfGIEcaV3rMQ6Q" name="TestId" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_05C2Jj20EfGIEcaV3rMQ6Q" name="TestDecsription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_05C2KD20EfGIEcaV3rMQ6Q" name="Satisfy">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_05C2KT20EfGIEcaV3rMQ6Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_SEqDgCL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_05C2Kj20EfGIEcaV3rMQ6Q" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_05C2LD20EfGIEcaV3rMQ6Q" name="Verify">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_05C2LT20EfGIEcaV3rMQ6Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YpGn8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_05C2Lj20EfGIEcaV3rMQ6Q" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_05C2MD20EfGIEcaV3rMQ6Q" name="Derive">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_05C2MT20EfGIEcaV3rMQ6Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_g1Pi8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_05C2Mj20EfGIEcaV3rMQ6Q" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_05C2ND20EfGIEcaV3rMQ6Q" name="Trace">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_05C2NT20EfGIEcaV3rMQ6Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_I17D8CR2EfGypJDCYMhY8g"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_05C2Nj20EfGIEcaV3rMQ6Q" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_05C2OD20EfGIEcaV3rMQ6Q" name="Description" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_05C2Oj20EfGIEcaV3rMQ6Q" name="Abstraction">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_05C2Oz20EfGIEcaV3rMQ6Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_xZQGICj_EfGMNMn9ZYmpDg"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_05C2PD20EfGIEcaV3rMQ6Q" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_05C2Pj20EfGIEcaV3rMQ6Q" name="Occurance">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_05C2Pz20EfGIEcaV3rMQ6Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_2kL58Cj_EfGMNMn9ZYmpDg"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_05C2QD20EfGIEcaV3rMQ6Q" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_05C2Qj20EfGIEcaV3rMQ6Q" name="Node">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_05C2Qz20EfGIEcaV3rMQ6Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_vu-OQCkCEfGODKHAOqQWuA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_05C2RD20EfGIEcaV3rMQ6Q" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_05C2Rj20EfGIEcaV3rMQ6Q" name="Node_NoneSuperior">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_05C2Rz20EfGIEcaV3rMQ6Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_wMCkwCkCEfGODKHAOqQWuA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_05C2SD20EfGIEcaV3rMQ6Q" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_05C2Sj20EfGIEcaV3rMQ6Q" name="Node_Superior">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_05C2Sz20EfGIEcaV3rMQ6Q" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_wuwQQCkCEfGODKHAOqQWuA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_05C2TD20EfGIEcaV3rMQ6Q" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_Cy5yMCkDEfGODKHAOqQWuA" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_Cy2u4CkDEfGODKHAOqQWuA/15" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Cy7nZikDEfGODKHAOqQWuA" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Cy7nZykDEfGODKHAOqQWuA" key="Version" value="0.0.16"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Cy7naCkDEfGODKHAOqQWuA" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Cy7naSkDEfGODKHAOqQWuA" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Cy7naikDEfGODKHAOqQWuA" key="Date" value="2026-03-26"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Cy7naykDEfGODKHAOqQWuA" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Cy5yMSkDEfGODKHAOqQWuA" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Cy5yMikDEfGODKHAOqQWuA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Cy5yMykDEfGODKHAOqQWuA" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Cy5yNSkDEfGODKHAOqQWuA" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5yNykDEfGODKHAOqQWuA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Cy5yOSkDEfGODKHAOqQWuA" name="Satisfied" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Boolean"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Cy5yOykDEfGODKHAOqQWuA" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Cy5yPCkDEfGODKHAOqQWuA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Cy5yPSkDEfGODKHAOqQWuA" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5yPykDEfGODKHAOqQWuA" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Cy5yQSkDEfGODKHAOqQWuA" name="Hardware">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Cy5yQikDEfGODKHAOqQWuA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_RUUpYCChEfGrV7t5cRX5cA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5yQykDEfGODKHAOqQWuA" name="base_Component" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Component"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5yRSkDEfGODKHAOqQWuA" name="base_PartDecomposition" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//PartDecomposition"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5yRykDEfGODKHAOqQWuA" name="base_ComponentRealization" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//ComponentRealization"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5ySSkDEfGODKHAOqQWuA" name="base_Association" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Association"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5ySykDEfGODKHAOqQWuA" name="base_AssociationClass" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//AssociationClass"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Cy5yTSkDEfGODKHAOqQWuA" name="System">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Cy5yTikDEfGODKHAOqQWuA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_ClMQQCIGEfG3qeJLAfqBSw"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Cy5yTykDEfGODKHAOqQWuA" name="SystemDescription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5yUSkDEfGODKHAOqQWuA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Cy5yUykDEfGODKHAOqQWuA" name="TestCase">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Cy5yVCkDEfGODKHAOqQWuA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_KJ068CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5yVSkDEfGODKHAOqQWuA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Cy5yVykDEfGODKHAOqQWuA" name="TestId" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Cy5yWSkDEfGODKHAOqQWuA" name="TestDecsription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Cy5yWykDEfGODKHAOqQWuA" name="Satisfy">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Cy5yXCkDEfGODKHAOqQWuA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_SEqDgCL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5yXSkDEfGODKHAOqQWuA" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Cy5yXykDEfGODKHAOqQWuA" name="Verify">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Cy5yYCkDEfGODKHAOqQWuA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YpGn8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5yYSkDEfGODKHAOqQWuA" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Cy5yYykDEfGODKHAOqQWuA" name="Derive">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Cy5yZCkDEfGODKHAOqQWuA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_g1Pi8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5yZSkDEfGODKHAOqQWuA" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Cy5yZykDEfGODKHAOqQWuA" name="Trace">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Cy5yaCkDEfGODKHAOqQWuA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_I17D8CR2EfGypJDCYMhY8g"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5yaSkDEfGODKHAOqQWuA" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Cy5yaykDEfGODKHAOqQWuA" name="Description" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Cy5ybSkDEfGODKHAOqQWuA" name="Abstraction">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Cy5ybikDEfGODKHAOqQWuA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_xZQGICj_EfGMNMn9ZYmpDg"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5ybykDEfGODKHAOqQWuA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Cy5ycSkDEfGODKHAOqQWuA" name="Occurance">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Cy5ycikDEfGODKHAOqQWuA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_2kL58Cj_EfGMNMn9ZYmpDg"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5ycykDEfGODKHAOqQWuA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Cy5ydSkDEfGODKHAOqQWuA" name="Node">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Cy5ydikDEfGODKHAOqQWuA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_vu-OQCkCEfGODKHAOqQWuA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5ydykDEfGODKHAOqQWuA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Cy5yeSkDEfGODKHAOqQWuA" name="Node_NoneSuperior">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Cy5yeikDEfGODKHAOqQWuA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_wMCkwCkCEfGODKHAOqQWuA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5yeykDEfGODKHAOqQWuA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Cy5yfSkDEfGODKHAOqQWuA" name="Node_Superior">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Cy5yfikDEfGODKHAOqQWuA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_wuwQQCkCEfGODKHAOqQWuA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Cy5yfykDEfGODKHAOqQWuA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_ETBBcCkAEfGMNMn9ZYmpDg" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_ES9-ICkAEfGMNMn9ZYmpDg/14" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ETC2oSkAEfGMNMn9ZYmpDg" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ETC2oikAEfGMNMn9ZYmpDg" key="Version" value="0.0.15"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ETC2oykAEfGMNMn9ZYmpDg" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ETC2pCkAEfGMNMn9ZYmpDg" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ETC2pSkAEfGMNMn9ZYmpDg" key="Date" value="2026-03-26"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ETC2pikAEfGMNMn9ZYmpDg" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ETBBcSkAEfGMNMn9ZYmpDg" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ETBBcikAEfGMNMn9ZYmpDg" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_ETBBcykAEfGMNMn9ZYmpDg" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_ETBBdSkAEfGMNMn9ZYmpDg" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ETBBdykAEfGMNMn9ZYmpDg" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_ETBBeSkAEfGMNMn9ZYmpDg" name="Satisfied" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Boolean"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ETBBeykAEfGMNMn9ZYmpDg" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ETBBfCkAEfGMNMn9ZYmpDg" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_ETBBfSkAEfGMNMn9ZYmpDg" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ETBBfykAEfGMNMn9ZYmpDg" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ETBBgSkAEfGMNMn9ZYmpDg" name="Hardware">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ETBBgikAEfGMNMn9ZYmpDg" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_RUUpYCChEfGrV7t5cRX5cA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ETBBgykAEfGMNMn9ZYmpDg" name="base_Component" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Component"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ETBBhSkAEfGMNMn9ZYmpDg" name="base_PartDecomposition" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//PartDecomposition"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ETBBhykAEfGMNMn9ZYmpDg" name="base_ComponentRealization" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//ComponentRealization"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ETBBiSkAEfGMNMn9ZYmpDg" name="base_Association" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Association"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ETBBiykAEfGMNMn9ZYmpDg" name="base_AssociationClass" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//AssociationClass"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ETBBjSkAEfGMNMn9ZYmpDg" name="System">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ETBBjikAEfGMNMn9ZYmpDg" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_ClMQQCIGEfG3qeJLAfqBSw"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_ETBBjykAEfGMNMn9ZYmpDg" name="SystemDescription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ETBBkSkAEfGMNMn9ZYmpDg" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ETBBkykAEfGMNMn9ZYmpDg" name="TestCase">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ETBBlCkAEfGMNMn9ZYmpDg" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_KJ068CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ETBBlSkAEfGMNMn9ZYmpDg" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_ETBBlykAEfGMNMn9ZYmpDg" name="TestId" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_ETBBmSkAEfGMNMn9ZYmpDg" name="TestDecsription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ETBBmykAEfGMNMn9ZYmpDg" name="Satisfy">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ETBBnCkAEfGMNMn9ZYmpDg" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_SEqDgCL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ETBBnSkAEfGMNMn9ZYmpDg" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ETBBnykAEfGMNMn9ZYmpDg" name="Verify">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ETBBoCkAEfGMNMn9ZYmpDg" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YpGn8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ETBBoSkAEfGMNMn9ZYmpDg" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ETBBoykAEfGMNMn9ZYmpDg" name="Derive">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ETBBpCkAEfGMNMn9ZYmpDg" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_g1Pi8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ETBBpSkAEfGMNMn9ZYmpDg" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ETBBpykAEfGMNMn9ZYmpDg" name="Trace">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ETBBqCkAEfGMNMn9ZYmpDg" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_I17D8CR2EfGypJDCYMhY8g"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ETBBqSkAEfGMNMn9ZYmpDg" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_ETBBqykAEfGMNMn9ZYmpDg" name="Description" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ETBBrSkAEfGMNMn9ZYmpDg" name="Abstraction">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ETBBrikAEfGMNMn9ZYmpDg" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_xZQGICj_EfGMNMn9ZYmpDg"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ETBBrykAEfGMNMn9ZYmpDg" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ETBBsSkAEfGMNMn9ZYmpDg" name="Occurance">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ETBBsikAEfGMNMn9ZYmpDg" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_2kL58Cj_EfGMNMn9ZYmpDg"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ETBBsykAEfGMNMn9ZYmpDg" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_VJfHUCR2EfGypJDCYMhY8g" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_VJcrECR2EfGypJDCYMhY8g/13" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VJg8hSR2EfGypJDCYMhY8g" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_VJg8hiR2EfGypJDCYMhY8g" key="Version" value="0.0.14"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_VJg8hyR2EfGypJDCYMhY8g" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_VJg8iCR2EfGypJDCYMhY8g" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_VJg8iSR2EfGypJDCYMhY8g" key="Date" value="2026-03-20"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_VJg8iiR2EfGypJDCYMhY8g" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VJfHUSR2EfGypJDCYMhY8g" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VJfHUiR2EfGypJDCYMhY8g" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_VJfHUyR2EfGypJDCYMhY8g" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_VJfHVSR2EfGypJDCYMhY8g" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VJfHVyR2EfGypJDCYMhY8g" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_VJfHWSR2EfGypJDCYMhY8g" name="Satisfied" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Boolean"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VJfHWyR2EfGypJDCYMhY8g" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VJfHXCR2EfGypJDCYMhY8g" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_VJfHXSR2EfGypJDCYMhY8g" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VJfHXyR2EfGypJDCYMhY8g" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VJfHYSR2EfGypJDCYMhY8g" name="Hardware">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VJfHYiR2EfGypJDCYMhY8g" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_RUUpYCChEfGrV7t5cRX5cA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VJfHYyR2EfGypJDCYMhY8g" name="base_Component" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Component"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VJfHZSR2EfGypJDCYMhY8g" name="base_PartDecomposition" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//PartDecomposition"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VJfHZyR2EfGypJDCYMhY8g" name="base_ComponentRealization" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//ComponentRealization"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VJfHaSR2EfGypJDCYMhY8g" name="base_Association" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Association"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VJfHayR2EfGypJDCYMhY8g" name="base_AssociationClass" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//AssociationClass"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VJfHbSR2EfGypJDCYMhY8g" name="System">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VJfHbiR2EfGypJDCYMhY8g" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_ClMQQCIGEfG3qeJLAfqBSw"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_VJfHbyR2EfGypJDCYMhY8g" name="SystemDescription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VJfHcSR2EfGypJDCYMhY8g" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VJfHcyR2EfGypJDCYMhY8g" name="TestCase">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VJfHdCR2EfGypJDCYMhY8g" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_KJ068CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VJfHdSR2EfGypJDCYMhY8g" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_VJfHdyR2EfGypJDCYMhY8g" name="TestId" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_VJfHeSR2EfGypJDCYMhY8g" name="TestDecsription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VJfHeyR2EfGypJDCYMhY8g" name="Satisfy">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VJfHfCR2EfGypJDCYMhY8g" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_SEqDgCL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VJfHfSR2EfGypJDCYMhY8g" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VJfHfyR2EfGypJDCYMhY8g" name="Verify">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VJfHgCR2EfGypJDCYMhY8g" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YpGn8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VJfHgSR2EfGypJDCYMhY8g" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VJfHgyR2EfGypJDCYMhY8g" name="Derive">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VJfHhCR2EfGypJDCYMhY8g" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_g1Pi8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VJfHhSR2EfGypJDCYMhY8g" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_VJfHhyR2EfGypJDCYMhY8g" name="Trace">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VJfHiCR2EfGypJDCYMhY8g" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_I17D8CR2EfGypJDCYMhY8g"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_VJfHiSR2EfGypJDCYMhY8g" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_VJfHiyR2EfGypJDCYMhY8g" name="Description" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_Kd5NgCRZEfGjcpBTU_5ahQ" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_Kd4mcCRZEfGjcpBTU_5ahQ/12" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Kd50myRZEfGjcpBTU_5ahQ" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Kd50nCRZEfGjcpBTU_5ahQ" key="Version" value="0.0.13"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Kd50nSRZEfGjcpBTU_5ahQ" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Kd50niRZEfGjcpBTU_5ahQ" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Kd50nyRZEfGjcpBTU_5ahQ" key="Date" value="2026-03-20"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Kd50oCRZEfGjcpBTU_5ahQ" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Kd5NgSRZEfGjcpBTU_5ahQ" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Kd5NgiRZEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Kd5NgyRZEfGjcpBTU_5ahQ" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Kd5NhSRZEfGjcpBTU_5ahQ" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Kd5NhyRZEfGjcpBTU_5ahQ" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Kd5NiSRZEfGjcpBTU_5ahQ" name="Satisfied" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Boolean"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Kd5NiyRZEfGjcpBTU_5ahQ" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Kd5NjCRZEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Kd5NjSRZEfGjcpBTU_5ahQ" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Kd5NjyRZEfGjcpBTU_5ahQ" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Kd5NkSRZEfGjcpBTU_5ahQ" name="Hardware">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Kd5NkiRZEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_RUUpYCChEfGrV7t5cRX5cA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Kd5NkyRZEfGjcpBTU_5ahQ" name="base_Component" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Component"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Kd5NlSRZEfGjcpBTU_5ahQ" name="base_PartDecomposition" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//PartDecomposition"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Kd5NlyRZEfGjcpBTU_5ahQ" name="base_ComponentRealization" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//ComponentRealization"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Kd5NmSRZEfGjcpBTU_5ahQ" name="base_Association" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Association"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Kd5NmyRZEfGjcpBTU_5ahQ" name="base_AssociationClass" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//AssociationClass"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Kd5NnSRZEfGjcpBTU_5ahQ" name="System">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Kd5NniRZEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_ClMQQCIGEfG3qeJLAfqBSw"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Kd5NnyRZEfGjcpBTU_5ahQ" name="SystemDescription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Kd5NoSRZEfGjcpBTU_5ahQ" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Kd5NoyRZEfGjcpBTU_5ahQ" name="TestCase">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Kd5NpCRZEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_KJ068CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Kd5NpSRZEfGjcpBTU_5ahQ" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Kd5NpyRZEfGjcpBTU_5ahQ" name="TestId" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_Kd5NqSRZEfGjcpBTU_5ahQ" name="TestDecsription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Kd5NqyRZEfGjcpBTU_5ahQ" name="Satisfy">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Kd5NrCRZEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_SEqDgCL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Kd5NrSRZEfGjcpBTU_5ahQ" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Kd5NryRZEfGjcpBTU_5ahQ" name="Verify">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Kd5NsCRZEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YpGn8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Kd5NsSRZEfGjcpBTU_5ahQ" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_Kd5NsyRZEfGjcpBTU_5ahQ" name="Derive">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Kd5NtCRZEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_g1Pi8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_Kd5NtSRZEfGjcpBTU_5ahQ" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_j6ZSgSRYEfGjcpBTU_5ahQ" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_j6ZSgCRYEfGjcpBTU_5ahQ/11" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_j6agpCRYEfGjcpBTU_5ahQ" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_j6agpSRYEfGjcpBTU_5ahQ" key="Version" value="0.0.12"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_j6agpiRYEfGjcpBTU_5ahQ" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_j6agpyRYEfGjcpBTU_5ahQ" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_j6agqCRYEfGjcpBTU_5ahQ" key="Date" value="2026-03-20"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_j6agqSRYEfGjcpBTU_5ahQ" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_j6ZSgiRYEfGjcpBTU_5ahQ" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_j6ZSgyRYEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_j6ZShCRYEfGjcpBTU_5ahQ" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_j6ZShiRYEfGjcpBTU_5ahQ" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_j6ZSiCRYEfGjcpBTU_5ahQ" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_j6ZSiiRYEfGjcpBTU_5ahQ" name="Satisfied" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Boolean"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_j6ZSjCRYEfGjcpBTU_5ahQ" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_j6ZSjSRYEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_j6ZSjiRYEfGjcpBTU_5ahQ" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_j6ZSkCRYEfGjcpBTU_5ahQ" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_j6ZSkiRYEfGjcpBTU_5ahQ" name="Hardware">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_j6ZSkyRYEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_RUUpYCChEfGrV7t5cRX5cA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_j6ZSlCRYEfGjcpBTU_5ahQ" name="base_Component" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Component"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_j6ZSliRYEfGjcpBTU_5ahQ" name="base_PartDecomposition" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//PartDecomposition"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_j6ZSmCRYEfGjcpBTU_5ahQ" name="base_ComponentRealization" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//ComponentRealization"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_j6ZSmiRYEfGjcpBTU_5ahQ" name="base_Association" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Association"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_j6ZSnCRYEfGjcpBTU_5ahQ" name="base_AssociationClass" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//AssociationClass"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_j6ZSniRYEfGjcpBTU_5ahQ" name="System">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_j6ZSnyRYEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_ClMQQCIGEfG3qeJLAfqBSw"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_j6ZSoCRYEfGjcpBTU_5ahQ" name="SystemDescription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_j6ZSoiRYEfGjcpBTU_5ahQ" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_j6ZSpCRYEfGjcpBTU_5ahQ" name="TestCase">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_j6ZSpSRYEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_KJ068CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_j6ZSpiRYEfGjcpBTU_5ahQ" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_j6ZSqCRYEfGjcpBTU_5ahQ" name="TestIdent" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_j6ZSqiRYEfGjcpBTU_5ahQ" name="TestDecsription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_j6ZSrCRYEfGjcpBTU_5ahQ" name="Satisfy">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_j6ZSrSRYEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_SEqDgCL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_j6ZSriRYEfGjcpBTU_5ahQ" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_j6ZSsCRYEfGjcpBTU_5ahQ" name="Verify">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_j6ZSsSRYEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YpGn8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_j6ZSsiRYEfGjcpBTU_5ahQ" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_j6ZStCRYEfGjcpBTU_5ahQ" name="Derive">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_j6ZStSRYEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_g1Pi8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_j6ZStiRYEfGjcpBTU_5ahQ" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_8fnxQCRXEfGjcpBTU_5ahQ" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_8fnKMCRXEfGjcpBTU_5ahQ/10" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_8fo_YiRXEfGjcpBTU_5ahQ" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_8fo_YyRXEfGjcpBTU_5ahQ" key="Version" value="0.0.11"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_8fo_ZCRXEfGjcpBTU_5ahQ" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_8fo_ZSRXEfGjcpBTU_5ahQ" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_8fo_ZiRXEfGjcpBTU_5ahQ" key="Date" value="2026-03-20"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_8fo_ZyRXEfGjcpBTU_5ahQ" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_8fnxQSRXEfGjcpBTU_5ahQ" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_8fnxQiRXEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_8fnxQyRXEfGjcpBTU_5ahQ" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_8fnxRSRXEfGjcpBTU_5ahQ" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_8fnxRyRXEfGjcpBTU_5ahQ" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_8fnxSSRXEfGjcpBTU_5ahQ" name="Satisfied" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Boolean"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_8fnxSyRXEfGjcpBTU_5ahQ" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_8fnxTCRXEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_8fnxTSRXEfGjcpBTU_5ahQ" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_8fnxTyRXEfGjcpBTU_5ahQ" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_8fnxUSRXEfGjcpBTU_5ahQ" name="Hardware">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_8fnxUiRXEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_RUUpYCChEfGrV7t5cRX5cA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_8fnxUyRXEfGjcpBTU_5ahQ" name="base_Component" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Component"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_8fnxVSRXEfGjcpBTU_5ahQ" name="base_PartDecomposition" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//PartDecomposition"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_8fnxVyRXEfGjcpBTU_5ahQ" name="base_ComponentRealization" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//ComponentRealization"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_8fnxWSRXEfGjcpBTU_5ahQ" name="base_Association" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Association"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_8fnxWyRXEfGjcpBTU_5ahQ" name="base_AssociationClass" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//AssociationClass"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_8fnxXSRXEfGjcpBTU_5ahQ" name="System">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_8fnxXiRXEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_ClMQQCIGEfG3qeJLAfqBSw"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_8fnxXyRXEfGjcpBTU_5ahQ" name="SystemDescription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_8fnxYSRXEfGjcpBTU_5ahQ" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_8fnxYyRXEfGjcpBTU_5ahQ" name="TestCase">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_8fnxZCRXEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_KJ068CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_8fnxZSRXEfGjcpBTU_5ahQ" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_8fnxZyRXEfGjcpBTU_5ahQ" name="TestIdent" ordered="false" unique="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_8fnxaSRXEfGjcpBTU_5ahQ" name="TestDecsription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_8fnxayRXEfGjcpBTU_5ahQ" name="Satisfy">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_8fnxbCRXEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_SEqDgCL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_8fnxbSRXEfGjcpBTU_5ahQ" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_8fnxbyRXEfGjcpBTU_5ahQ" name="Verify">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_8fnxcCRXEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YpGn8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_8fnxcSRXEfGjcpBTU_5ahQ" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_8fnxcyRXEfGjcpBTU_5ahQ" name="Derive">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_8fnxdCRXEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_g1Pi8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_8fnxdSRXEfGjcpBTU_5ahQ" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_OYWi0CRXEfGjcpBTU_5ahQ" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_OYV7wCRXEfGjcpBTU_5ahQ/9" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OYXw9CRXEfGjcpBTU_5ahQ" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_OYXw9SRXEfGjcpBTU_5ahQ" key="Version" value="0.0.10"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_OYXw9iRXEfGjcpBTU_5ahQ" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_OYXw9yRXEfGjcpBTU_5ahQ" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_OYXw-CRXEfGjcpBTU_5ahQ" key="Date" value="2026-03-20"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_OYXw-SRXEfGjcpBTU_5ahQ" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_OYWi0SRXEfGjcpBTU_5ahQ" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OYWi0iRXEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_OYWi0yRXEfGjcpBTU_5ahQ" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_OYWi1SRXEfGjcpBTU_5ahQ" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_OYWi1yRXEfGjcpBTU_5ahQ" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_OYWi2SRXEfGjcpBTU_5ahQ" name="Satisfied" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Boolean"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_OYWi2yRXEfGjcpBTU_5ahQ" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OYWi3CRXEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_OYWi3SRXEfGjcpBTU_5ahQ" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_OYWi3yRXEfGjcpBTU_5ahQ" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_OYWi4SRXEfGjcpBTU_5ahQ" name="Hardware">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OYWi4iRXEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_RUUpYCChEfGrV7t5cRX5cA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_OYWi4yRXEfGjcpBTU_5ahQ" name="base_Component" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Component"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_OYWi5SRXEfGjcpBTU_5ahQ" name="base_PartDecomposition" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//PartDecomposition"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_OYWi5yRXEfGjcpBTU_5ahQ" name="base_ComponentRealization" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//ComponentRealization"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_OYWi6SRXEfGjcpBTU_5ahQ" name="base_Association" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Association"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_OYWi6yRXEfGjcpBTU_5ahQ" name="base_AssociationClass" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//AssociationClass"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_OYWi7SRXEfGjcpBTU_5ahQ" name="System">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OYWi7iRXEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_ClMQQCIGEfG3qeJLAfqBSw"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_OYWi7yRXEfGjcpBTU_5ahQ" name="SystemDescription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_OYWi8SRXEfGjcpBTU_5ahQ" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_OYWi8yRXEfGjcpBTU_5ahQ" name="TestCase">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OYWi9CRXEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_KJ068CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_OYWi9SRXEfGjcpBTU_5ahQ" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_OYWi9yRXEfGjcpBTU_5ahQ" name="TestID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_OYWi-SRXEfGjcpBTU_5ahQ" name="TestDecsription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_OYWi-yRXEfGjcpBTU_5ahQ" name="Satisfy">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OYWi_CRXEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_SEqDgCL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_OYWi_SRXEfGjcpBTU_5ahQ" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_OYWi_yRXEfGjcpBTU_5ahQ" name="Verify">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OYWjACRXEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YpGn8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_OYWjASRXEfGjcpBTU_5ahQ" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_OYWjAyRXEfGjcpBTU_5ahQ" name="Derive">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OYWjBCRXEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_g1Pi8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_OYWjBSRXEfGjcpBTU_5ahQ" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_ZMnzICRWEfGjcpBTU_5ahQ" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_ZMkv0CRWEfGjcpBTU_5ahQ/8" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ZMpoUyRWEfGjcpBTU_5ahQ" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ZMpoVCRWEfGjcpBTU_5ahQ" key="Version" value="0.0.9"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ZMpoVSRWEfGjcpBTU_5ahQ" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ZMpoViRWEfGjcpBTU_5ahQ" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ZMpoVyRWEfGjcpBTU_5ahQ" key="Date" value="2026-03-20"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ZMpoWCRWEfGjcpBTU_5ahQ" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ZMnzISRWEfGjcpBTU_5ahQ" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ZMnzIiRWEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_ZMnzIyRWEfGjcpBTU_5ahQ" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_ZMnzJSRWEfGjcpBTU_5ahQ" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ZMnzJyRWEfGjcpBTU_5ahQ" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_ZMnzKSRWEfGjcpBTU_5ahQ" name="Satisfied" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Boolean"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ZMnzKyRWEfGjcpBTU_5ahQ" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ZMnzLCRWEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_ZMnzLSRWEfGjcpBTU_5ahQ" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ZMnzLyRWEfGjcpBTU_5ahQ" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ZMnzMSRWEfGjcpBTU_5ahQ" name="Hardware">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ZMnzMiRWEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_RUUpYCChEfGrV7t5cRX5cA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ZMnzMyRWEfGjcpBTU_5ahQ" name="base_Component" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Component"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ZMnzNSRWEfGjcpBTU_5ahQ" name="base_PartDecomposition" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//PartDecomposition"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ZMnzNyRWEfGjcpBTU_5ahQ" name="base_ComponentRealization" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//ComponentRealization"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ZMnzOSRWEfGjcpBTU_5ahQ" name="base_Association" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Association"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ZMnzOyRWEfGjcpBTU_5ahQ" name="base_AssociationClass" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//AssociationClass"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ZMnzPSRWEfGjcpBTU_5ahQ" name="System">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ZMnzPiRWEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_ClMQQCIGEfG3qeJLAfqBSw"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_ZMnzPyRWEfGjcpBTU_5ahQ" name="SystemDescription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ZMnzQSRWEfGjcpBTU_5ahQ" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ZMnzQyRWEfGjcpBTU_5ahQ" name="TestCase">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ZMnzRCRWEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_KJ068CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ZMnzRSRWEfGjcpBTU_5ahQ" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ZMnzRyRWEfGjcpBTU_5ahQ" name="Satisfy">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ZMnzSCRWEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_SEqDgCL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ZMnzSSRWEfGjcpBTU_5ahQ" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ZMnzSyRWEfGjcpBTU_5ahQ" name="Verify">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ZMnzTCRWEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YpGn8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ZMnzTSRWEfGjcpBTU_5ahQ" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_ZMnzTyRWEfGjcpBTU_5ahQ" name="Derive">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ZMnzUCRWEfGjcpBTU_5ahQ" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_g1Pi8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_ZMnzUSRWEfGjcpBTU_5ahQ" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_kslA4CL5EfGPbtlY7hhYIA" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_ksgvcCL5EfGPbtlY7hhYIA/7" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ksmPASL5EfGPbtlY7hhYIA" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ksmPAiL5EfGPbtlY7hhYIA" key="Version" value="0.0.8"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ksmPAyL5EfGPbtlY7hhYIA" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ksmPBCL5EfGPbtlY7hhYIA" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ksmPBSL5EfGPbtlY7hhYIA" key="Date" value="2026-03-18"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ksmPBiL5EfGPbtlY7hhYIA" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_kslA4SL5EfGPbtlY7hhYIA" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_kslA4iL5EfGPbtlY7hhYIA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_kslA4yL5EfGPbtlY7hhYIA" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_kslA5SL5EfGPbtlY7hhYIA" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_kslA5yL5EfGPbtlY7hhYIA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_kslA6SL5EfGPbtlY7hhYIA" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_kslA6iL5EfGPbtlY7hhYIA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_kslA6yL5EfGPbtlY7hhYIA" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_kslA7SL5EfGPbtlY7hhYIA" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_kslA7yL5EfGPbtlY7hhYIA" name="Hardware">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_kslA8CL5EfGPbtlY7hhYIA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_RUUpYCChEfGrV7t5cRX5cA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_kslA8SL5EfGPbtlY7hhYIA" name="base_Component" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Component"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_kslA8yL5EfGPbtlY7hhYIA" name="base_PartDecomposition" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//PartDecomposition"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_kslA9SL5EfGPbtlY7hhYIA" name="base_ComponentRealization" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//ComponentRealization"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_kslA9yL5EfGPbtlY7hhYIA" name="base_Association" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Association"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_kslA-SL5EfGPbtlY7hhYIA" name="base_AssociationClass" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//AssociationClass"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_kslA-yL5EfGPbtlY7hhYIA" name="System">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_kslA_CL5EfGPbtlY7hhYIA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_ClMQQCIGEfG3qeJLAfqBSw"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_kslA_SL5EfGPbtlY7hhYIA" name="SystemDescription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_kslA_yL5EfGPbtlY7hhYIA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_kslBASL5EfGPbtlY7hhYIA" name="TestCase">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_kslBAiL5EfGPbtlY7hhYIA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_KJ068CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_kslBAyL5EfGPbtlY7hhYIA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_kslBBSL5EfGPbtlY7hhYIA" name="Satisfy">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_kslBBiL5EfGPbtlY7hhYIA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_SEqDgCL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_kslBByL5EfGPbtlY7hhYIA" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_kslBCSL5EfGPbtlY7hhYIA" name="Verify">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_kslBCiL5EfGPbtlY7hhYIA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YpGn8CL5EfGPbtlY7hhYIA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_kslBCyL5EfGPbtlY7hhYIA" name="base_Dependency" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Dependency"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_kslBDSL5EfGPbtlY7hhYIA" name="Derive">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_kslBDiL5EfGPbtlY7hhYIA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_g1Pi8CL5EfGPbtlY7hhYIA"/>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_RwFbMCIIEfG3qeJLAfqBSw" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_RwE0ICIIEfG3qeJLAfqBSw/6" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_RwGCSCIIEfG3qeJLAfqBSw" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_RwGCSSIIEfG3qeJLAfqBSw" key="Version" value="0.0.7"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_RwGCSiIIEfG3qeJLAfqBSw" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_RwGCSyIIEfG3qeJLAfqBSw" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_RwGCTCIIEfG3qeJLAfqBSw" key="Date" value="2026-03-17"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_RwGCTSIIEfG3qeJLAfqBSw" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_RwFbMSIIEfG3qeJLAfqBSw" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_RwFbMiIIEfG3qeJLAfqBSw" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_RwFbMyIIEfG3qeJLAfqBSw" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_RwFbNSIIEfG3qeJLAfqBSw" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_RwFbNyIIEfG3qeJLAfqBSw" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_RwFbOSIIEfG3qeJLAfqBSw" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_RwFbOiIIEfG3qeJLAfqBSw" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_RwFbOyIIEfG3qeJLAfqBSw" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_RwFbPSIIEfG3qeJLAfqBSw" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_RwFbPyIIEfG3qeJLAfqBSw" name="Hardware">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_RwFbQCIIEfG3qeJLAfqBSw" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_RUUpYCChEfGrV7t5cRX5cA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_RwFbQSIIEfG3qeJLAfqBSw" name="base_Component" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Component"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_RwFbQyIIEfG3qeJLAfqBSw" name="base_PartDecomposition" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//PartDecomposition"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_RwFbRSIIEfG3qeJLAfqBSw" name="base_ComponentRealization" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//ComponentRealization"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_RwFbRyIIEfG3qeJLAfqBSw" name="base_Association" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Association"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_RwFbSSIIEfG3qeJLAfqBSw" name="base_AssociationClass" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//AssociationClass"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_RwFbSyIIEfG3qeJLAfqBSw" name="System">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_RwFbTCIIEfG3qeJLAfqBSw" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_ClMQQCIGEfG3qeJLAfqBSw"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_RwFbTSIIEfG3qeJLAfqBSw" name="SystemDescription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_RwFbTyIIEfG3qeJLAfqBSw" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_iNFEACIGEfG3qeJLAfqBSw" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_iNCnwCIGEfG3qeJLAfqBSw/5" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_iNG5NiIGEfG3qeJLAfqBSw" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_iNG5NyIGEfG3qeJLAfqBSw" key="Version" value="0.0.6"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_iNG5OCIGEfG3qeJLAfqBSw" key="Comment" value="+ Doc Package&#xD;&#xA;+ System"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_iNG5OSIGEfG3qeJLAfqBSw" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_iNG5OiIGEfG3qeJLAfqBSw" key="Date" value="2026-03-17"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_iNG5OyIGEfG3qeJLAfqBSw" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_iNFEASIGEfG3qeJLAfqBSw" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_iNFEAiIGEfG3qeJLAfqBSw" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_iNFEAyIGEfG3qeJLAfqBSw" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_iNFEBSIGEfG3qeJLAfqBSw" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_iNFEByIGEfG3qeJLAfqBSw" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_iNFECSIGEfG3qeJLAfqBSw" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_iNFECiIGEfG3qeJLAfqBSw" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_iNFECyIGEfG3qeJLAfqBSw" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_iNFEDSIGEfG3qeJLAfqBSw" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_iNFEDyIGEfG3qeJLAfqBSw" name="Hardware">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_iNFEECIGEfG3qeJLAfqBSw" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_RUUpYCChEfGrV7t5cRX5cA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_iNFEESIGEfG3qeJLAfqBSw" name="base_Component" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Component"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_iNFEEyIGEfG3qeJLAfqBSw" name="base_PartDecomposition" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//PartDecomposition"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_iNFEFSIGEfG3qeJLAfqBSw" name="base_ComponentRealization" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//ComponentRealization"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_iNFEFyIGEfG3qeJLAfqBSw" name="base_Association" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Association"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_iNFEGSIGEfG3qeJLAfqBSw" name="base_AssociationClass" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//AssociationClass"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_iNFEGyIGEfG3qeJLAfqBSw" name="System">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_iNFEHCIGEfG3qeJLAfqBSw" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_ClMQQCIGEfG3qeJLAfqBSw"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_iNFEHSIGEfG3qeJLAfqBSw" name="SystemDescription" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_iNFEHyIGEfG3qeJLAfqBSw" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_cWL-4CCiEfGfifRraMB5xA" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_cWIUgCCiEfGfifRraMB5xA/4" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_cWMl9yCiEfGfifRraMB5xA" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_cWMl-CCiEfGfifRraMB5xA" key="Version" value="0.0.5"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_cWMl-SCiEfGfifRraMB5xA" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_cWMl-iCiEfGfifRraMB5xA" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_cWMl-yCiEfGfifRraMB5xA" key="Date" value="2026-03-15"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_cWMl_CCiEfGfifRraMB5xA" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_cWL-4SCiEfGfifRraMB5xA" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_cWL-4iCiEfGfifRraMB5xA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_cWL-4yCiEfGfifRraMB5xA" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_cWL-5SCiEfGfifRraMB5xA" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_cWL-5yCiEfGfifRraMB5xA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_cWL-6SCiEfGfifRraMB5xA" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_cWL-6iCiEfGfifRraMB5xA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_cWL-6yCiEfGfifRraMB5xA" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_cWL-7SCiEfGfifRraMB5xA" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_cWL-7yCiEfGfifRraMB5xA" name="Hardware">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_cWL-8CCiEfGfifRraMB5xA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_RUUpYCChEfGrV7t5cRX5cA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_cWL-8SCiEfGfifRraMB5xA" name="base_Component" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Component"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_cWL-8yCiEfGfifRraMB5xA" name="base_PartDecomposition" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//PartDecomposition"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_cWL-9SCiEfGfifRraMB5xA" name="base_ComponentRealization" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//ComponentRealization"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_cWL-9yCiEfGfifRraMB5xA" name="base_Association" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Association"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_cWL--SCiEfGfifRraMB5xA" name="base_AssociationClass" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//AssociationClass"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_WlXFMCChEfGrV7t5cRX5cA" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_WlVQACChEfGrV7t5cRX5cA/3" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_WlYTUSChEfGrV7t5cRX5cA" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_WlYTUiChEfGrV7t5cRX5cA" key="Version" value="0.0.4"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_WlYTUyChEfGrV7t5cRX5cA" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_WlYTVCChEfGrV7t5cRX5cA" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_WlYTVSChEfGrV7t5cRX5cA" key="Date" value="2026-03-15"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_WlYTViChEfGrV7t5cRX5cA" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_WlXFMSChEfGrV7t5cRX5cA" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_WlXFMiChEfGrV7t5cRX5cA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_WlXFMyChEfGrV7t5cRX5cA" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_WlXFNSChEfGrV7t5cRX5cA" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_WlXFNyChEfGrV7t5cRX5cA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_WlXFOSChEfGrV7t5cRX5cA" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_WlXFOiChEfGrV7t5cRX5cA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_WlXFOyChEfGrV7t5cRX5cA" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_WlXFPSChEfGrV7t5cRX5cA" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_WlXFPyChEfGrV7t5cRX5cA" name="Hardware">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_WlXFQCChEfGrV7t5cRX5cA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_RUUpYCChEfGrV7t5cRX5cA"/>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_WlXFQSChEfGrV7t5cRX5cA" name="base_Component" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Component"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_WlXFQyChEfGrV7t5cRX5cA" name="base_PartDecomposition" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//PartDecomposition"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_WlXFRSChEfGrV7t5cRX5cA" name="base_ComponentRealization" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//ComponentRealization"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_DHYskB4PEfGZuP7y8-78UA" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_DHVpQB4PEfGZuP7y8-78UA/2" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_DHahwB4PEfGZuP7y8-78UA" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_DHahwR4PEfGZuP7y8-78UA" key="Version" value="0.0.3"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_DHahwh4PEfGZuP7y8-78UA" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_DHahwx4PEfGZuP7y8-78UA" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_DHahxB4PEfGZuP7y8-78UA" key="Date" value="2026-03-12"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_DHahxR4PEfGZuP7y8-78UA" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_DHYskR4PEfGZuP7y8-78UA" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_DHYskh4PEfGZuP7y8-78UA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_DHYskx4PEfGZuP7y8-78UA" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_DHYslR4PEfGZuP7y8-78UA" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_DHYslx4PEfGZuP7y8-78UA" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_DHYsmR4PEfGZuP7y8-78UA" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_DHYsmh4PEfGZuP7y8-78UA" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_DHYsmx4PEfGZuP7y8-78UA" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_DHYsnR4PEfGZuP7y8-78UA" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_IeD9sR4MEfGBdLUhSsdLcg" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_IeD9sB4MEfGBdLUhSsdLcg/1" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_IeEkwh4MEfGBdLUhSsdLcg" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_IeEkwx4MEfGBdLUhSsdLcg" key="Version" value="0.0.2"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_IeEkxB4MEfGBdLUhSsdLcg" key="Comment" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_IeEkxR4MEfGBdLUhSsdLcg" key="Copyright" value=""/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_IeEkxh4MEfGBdLUhSsdLcg" key="Date" value="2026-03-12"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_IeEkxx4MEfGBdLUhSsdLcg" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_IeD9sh4MEfGBdLUhSsdLcg" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_IeD9sx4MEfGBdLUhSsdLcg" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_IeD9tB4MEfGBdLUhSsdLcg" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_IeD9th4MEfGBdLUhSsdLcg" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_IeD9uB4MEfGBdLUhSsdLcg" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_IeD9uh4MEfGBdLUhSsdLcg" name="StandardDocument">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_IeD9ux4MEfGBdLUhSsdLcg" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_5nnG0B4LEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_IeD9vB4MEfGBdLUhSsdLcg" name="Doc" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_IeD9vh4MEfGBdLUhSsdLcg" name="base_Package" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+    <contents xmi:type="ecore:EPackage" xmi:id="_xyqOsh4JEfGBdLUhSsdLcg" name="SoftwareEngineering" nsURI="http:///schemas/SoftwareEngineering/_xyqOsB4JEfGBdLUhSsdLcg/0" nsPrefix="SoftwareEngineering">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_xyqOvB4JEfGBdLUhSsdLcg" source="PapyrusVersion">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_xyqOvR4JEfGBdLUhSsdLcg" key="Version" value="0.0.1"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_xyqOvh4JEfGBdLUhSsdLcg" key="Comment" value="A"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_xyqOvx4JEfGBdLUhSsdLcg" key="Copyright" value="B"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_xyqOwB4JEfGBdLUhSsdLcg" key="Date" value="2026-03-12"/>
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_xyqOwR4JEfGBdLUhSsdLcg" key="Author" value="vl"/>
+      </eAnnotations>
+      <eClassifiers xmi:type="ecore:EClass" xmi:id="_xyqOsx4JEfGBdLUhSsdLcg" name="Req">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_xyqOtB4JEfGBdLUhSsdLcg" source="http://www.eclipse.org/uml2/2.0.0/UML" references="_YwjcIB4JEfGBdLUhSsdLcg"/>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_xyqOtR4JEfGBdLUhSsdLcg" name="ReqID" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//Integer"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="_xyqOtx4JEfGBdLUhSsdLcg" name="ReqText" ordered="false" lowerBound="1">
+          <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/uml2/5.0.0/Types#//String"/>
+        </eStructuralFeatures>
+        <eStructuralFeatures xmi:type="ecore:EReference" xmi:id="_xyqOuR4JEfGBdLUhSsdLcg" name="base_Class" ordered="false">
+          <eType xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Class"/>
+        </eStructuralFeatures>
+      </eClassifiers>
+    </contents>
+  </eAnnotations>
+  <elementImport xmi:type="uml:ElementImport" xmi:id="_okf2AB4JEfGBdLUhSsdLcg" alias="Class">
+    <importedElement xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Class"/>
+  </elementImport>
+  <elementImport xmi:type="uml:ElementImport" xmi:id="_FlHaoB4MEfGBdLUhSsdLcg" alias="Package">
+    <importedElement xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Package"/>
+  </elementImport>
+  <elementImport xmi:type="uml:ElementImport" xmi:id="_PephMCChEfGrV7t5cRX5cA" alias="Component">
+    <importedElement xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Component"/>
+  </elementImport>
+  <elementImport xmi:type="uml:ElementImport" xmi:id="_PeqvUCChEfGrV7t5cRX5cA" alias="PartDecomposition">
+    <importedElement xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#PartDecomposition"/>
+  </elementImport>
+  <elementImport xmi:type="uml:ElementImport" xmi:id="_PerWYCChEfGrV7t5cRX5cA" alias="ComponentRealization">
+    <importedElement xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#ComponentRealization"/>
+  </elementImport>
+  <elementImport xmi:type="uml:ElementImport" xmi:id="_YcPR0CCiEfGfifRraMB5xA" alias="Association">
+    <importedElement xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Association"/>
+  </elementImport>
+  <elementImport xmi:type="uml:ElementImport" xmi:id="_YcQf8CCiEfGfifRraMB5xA" alias="AssociationClass">
+    <importedElement xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#AssociationClass"/>
+  </elementImport>
+  <elementImport xmi:type="uml:ElementImport" xmi:id="_VJREACL5EfGPbtlY7hhYIA" alias="Dependency">
+    <importedElement xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Dependency"/>
+  </elementImport>
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_VBfJYB4JEfGBdLUhSsdLcg">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_VBfJYR4JEfGBdLUhSsdLcg">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_METAMODELS/UML.metamodel.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Stereotype" xmi:id="_YwjcIB4JEfGBdLUhSsdLcg" name="Req">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_cvD5EB4JEfGBdLUhSsdLcg" name="ReqID">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_hWLOIB4JEfGBdLUhSsdLcg" name="ReqText">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_qouXkR4JEfGBdLUhSsdLcg" name="base_Class" association="_qotwgB4JEfGBdLUhSsdLcg">
+      <type xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Class"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_qouXkh4JEfGBdLUhSsdLcg"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_x9N0YCRVEfGjcpBTU_5ahQ" name="Satisfied">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_h43zcD4yEfGaz5_sq8Pv8Q" name="RType" type="_mYJbID4yEfGaz5_sq8Pv8Q"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Extension" xmi:id="_qotwgB4JEfGBdLUhSsdLcg" name="E_Req_Class6" memberEnd="_qouXkB4JEfGBdLUhSsdLcg _qouXkR4JEfGBdLUhSsdLcg">
+    <ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="_qouXkB4JEfGBdLUhSsdLcg" name="extension_Req" type="_YwjcIB4JEfGBdLUhSsdLcg" aggregation="composite" association="_qotwgB4JEfGBdLUhSsdLcg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Stereotype" xmi:id="_5nnG0B4LEfGBdLUhSsdLcg" name="StandardDocument">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_-7k60B4LEfGBdLUhSsdLcg" name="Doc">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_HRWS8B4MEfGBdLUhSsdLcg" name="base_Package" association="_HRVr4B4MEfGBdLUhSsdLcg">
+      <type xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Package"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_HRWS8R4MEfGBdLUhSsdLcg"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Extension" xmi:id="_HRVr4B4MEfGBdLUhSsdLcg" name="E_StandardDocument_Package10" memberEnd="_HRVr4R4MEfGBdLUhSsdLcg _HRWS8B4MEfGBdLUhSsdLcg">
+    <ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="_HRVr4R4MEfGBdLUhSsdLcg" name="extension_StandardDocument" type="_5nnG0B4LEfGBdLUhSsdLcg" aggregation="composite" association="_HRVr4B4MEfGBdLUhSsdLcg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Stereotype" xmi:id="_RUUpYCChEfGrV7t5cRX5cA" name="Hardware">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_TyJ9wCChEfGrV7t5cRX5cA" name="base_Component" association="_TyIIkCChEfGrV7t5cRX5cA">
+      <type xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Component"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_TyJ9wSChEfGrV7t5cRX5cA"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_UWEjISChEfGrV7t5cRX5cA" name="base_PartDecomposition" association="_UWD8ECChEfGrV7t5cRX5cA">
+      <type xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#PartDecomposition"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_UWEjIiChEfGrV7t5cRX5cA"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_U8-LESChEfGrV7t5cRX5cA" name="base_ComponentRealization" association="_U8888CChEfGrV7t5cRX5cA">
+      <type xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#ComponentRealization"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_U8-LEiChEfGrV7t5cRX5cA"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Z_qMYCCiEfGfifRraMB5xA" name="base_Association" association="_Z_nJECCiEfGfifRraMB5xA">
+      <type xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Association"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Z_qMYSCiEfGfifRraMB5xA"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ahS50CCiEfGfifRraMB5xA" name="base_AssociationClass" association="_ahRrsCCiEfGfifRraMB5xA">
+      <type xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#AssociationClass"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ahS50SCiEfGfifRraMB5xA"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Extension" xmi:id="_TyIIkCChEfGrV7t5cRX5cA" name="E_Hardware_Component15" memberEnd="_TyJWsCChEfGrV7t5cRX5cA _TyJ9wCChEfGrV7t5cRX5cA">
+    <ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="_TyJWsCChEfGrV7t5cRX5cA" name="extension_Hardware" type="_RUUpYCChEfGrV7t5cRX5cA" aggregation="composite" association="_TyIIkCChEfGrV7t5cRX5cA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Extension" xmi:id="_UWD8ECChEfGrV7t5cRX5cA" name="E_Hardware_PartDecomposition16" memberEnd="_UWEjICChEfGrV7t5cRX5cA _UWEjISChEfGrV7t5cRX5cA">
+    <ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="_UWEjICChEfGrV7t5cRX5cA" name="extension_Hardware" type="_RUUpYCChEfGrV7t5cRX5cA" aggregation="composite" association="_UWD8ECChEfGrV7t5cRX5cA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Extension" xmi:id="_U8888CChEfGrV7t5cRX5cA" name="E_Hardware_ComponentRealization17" memberEnd="_U8-LECChEfGrV7t5cRX5cA _U8-LESChEfGrV7t5cRX5cA">
+    <ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="_U8-LECChEfGrV7t5cRX5cA" name="extension_Hardware" type="_RUUpYCChEfGrV7t5cRX5cA" aggregation="composite" association="_U8888CChEfGrV7t5cRX5cA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Extension" xmi:id="_Z_nJECCiEfGfifRraMB5xA" name="E_Hardware_Association20" memberEnd="_Z_plUCCiEfGfifRraMB5xA _Z_qMYCCiEfGfifRraMB5xA">
+    <ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="_Z_plUCCiEfGfifRraMB5xA" name="extension_Hardware" type="_RUUpYCChEfGrV7t5cRX5cA" aggregation="composite" association="_Z_nJECCiEfGfifRraMB5xA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Extension" xmi:id="_ahRrsCCiEfGfifRraMB5xA" name="E_Hardware_AssociationClass21" memberEnd="_ahSSwCCiEfGfifRraMB5xA _ahS50CCiEfGfifRraMB5xA">
+    <ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="_ahSSwCCiEfGfifRraMB5xA" name="extension_Hardware" type="_RUUpYCChEfGrV7t5cRX5cA" aggregation="composite" association="_ahRrsCCiEfGfifRraMB5xA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Stereotype" xmi:id="_ClMQQCIGEfG3qeJLAfqBSw" name="System">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_GIKnwCIGEfG3qeJLAfqBSw" name="SystemDescription">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Stereotype" xmi:id="_KJ068CL5EfGPbtlY7hhYIA" name="TestCase">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_RADy8SL5EfGPbtlY7hhYIA" name="base_Class" association="_RAB9wCL5EfGPbtlY7hhYIA">
+      <type xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Class"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_RAEaACL5EfGPbtlY7hhYIA"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_5aKRoCRWEfGjcpBTU_5ahQ" name="TestId">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_6OpCkCRWEfGjcpBTU_5ahQ" name="TestDecsription">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Extension" xmi:id="_RAB9wCL5EfGPbtlY7hhYIA" name="E_TestCase_Class25" memberEnd="_RADy8CL5EfGPbtlY7hhYIA _RADy8SL5EfGPbtlY7hhYIA">
+    <ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="_RADy8CL5EfGPbtlY7hhYIA" name="extension_TestCase" type="_KJ068CL5EfGPbtlY7hhYIA" aggregation="composite" association="_RAB9wCL5EfGPbtlY7hhYIA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Stereotype" xmi:id="_SEqDgCL5EfGPbtlY7hhYIA" name="Satisfy">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ctwJISL5EfGPbtlY7hhYIA" name="base_Dependency" association="_ctu7ACL5EfGPbtlY7hhYIA">
+      <type xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Dependency"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ctwJIiL5EfGPbtlY7hhYIA"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Stereotype" xmi:id="_YpGn8CL5EfGPbtlY7hhYIA" name="Verify">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_da6xICL5EfGPbtlY7hhYIA" name="base_Dependency" association="_da5jACL5EfGPbtlY7hhYIA">
+      <type xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Dependency"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_da6xISL5EfGPbtlY7hhYIA"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Extension" xmi:id="_ctu7ACL5EfGPbtlY7hhYIA" name="E_Satisfy_Dependency29" memberEnd="_ctwJICL5EfGPbtlY7hhYIA _ctwJISL5EfGPbtlY7hhYIA">
+    <ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="_ctwJICL5EfGPbtlY7hhYIA" name="extension_Satisfy" type="_SEqDgCL5EfGPbtlY7hhYIA" aggregation="composite" association="_ctu7ACL5EfGPbtlY7hhYIA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Extension" xmi:id="_da5jACL5EfGPbtlY7hhYIA" name="E_Verify_Dependency30" memberEnd="_da6KECL5EfGPbtlY7hhYIA _da6xICL5EfGPbtlY7hhYIA">
+    <ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="_da6KECL5EfGPbtlY7hhYIA" name="extension_Verify" type="_YpGn8CL5EfGPbtlY7hhYIA" aggregation="composite" association="_da5jACL5EfGPbtlY7hhYIA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Stereotype" xmi:id="_g1Pi8CL5EfGPbtlY7hhYIA" name="Derive">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_1mEKYSRVEfGjcpBTU_5ahQ" name="base_Dependency" association="_1mC8QCRVEfGjcpBTU_5ahQ">
+      <type xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Dependency"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1mEKYiRVEfGjcpBTU_5ahQ"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Extension" xmi:id="_1mC8QCRVEfGjcpBTU_5ahQ" name="E_Derive_Dependency32" memberEnd="_1mEKYCRVEfGjcpBTU_5ahQ _1mEKYSRVEfGjcpBTU_5ahQ">
+    <ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="_1mEKYCRVEfGjcpBTU_5ahQ" name="extension_Derive" type="_g1Pi8CL5EfGPbtlY7hhYIA" aggregation="composite" association="_1mC8QCRVEfGjcpBTU_5ahQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Stereotype" xmi:id="_I17D8CR2EfGypJDCYMhY8g" name="Trace">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_MC3hECR2EfGypJDCYMhY8g" name="base_Dependency" association="_MC1E0CR2EfGypJDCYMhY8g">
+      <type xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Dependency"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_MC3hESR2EfGypJDCYMhY8g"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Ntgd8CR2EfGypJDCYMhY8g" name="Description">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Extension" xmi:id="_MC1E0CR2EfGypJDCYMhY8g" name="E_Trace_Dependency34" memberEnd="_MC26ACR2EfGypJDCYMhY8g _MC3hECR2EfGypJDCYMhY8g">
+    <ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="_MC26ACR2EfGypJDCYMhY8g" name="extension_Trace" type="_I17D8CR2EfGypJDCYMhY8g" aggregation="composite" association="_MC1E0CR2EfGypJDCYMhY8g"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Stereotype" xmi:id="_xZQGICj_EfGMNMn9ZYmpDg" name="Abstraction">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_AQNTUSkAEfGMNMn9ZYmpDg" name="base_Class" association="_AQMFMCkAEfGMNMn9ZYmpDg">
+      <type xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Class"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_AQNTUikAEfGMNMn9ZYmpDg"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Stereotype" xmi:id="_2kL58Cj_EfGMNMn9ZYmpDg" name="Occurance">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_A7bakSkAEfGMNMn9ZYmpDg" name="base_Class" association="_A7azgCkAEfGMNMn9ZYmpDg">
+      <type xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Class"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_A7bakikAEfGMNMn9ZYmpDg"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Extension" xmi:id="_AQMFMCkAEfGMNMn9ZYmpDg" name="E_Abstraction_Class37" memberEnd="_AQNTUCkAEfGMNMn9ZYmpDg _AQNTUSkAEfGMNMn9ZYmpDg">
+    <ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="_AQNTUCkAEfGMNMn9ZYmpDg" name="extension_Abstraction" type="_xZQGICj_EfGMNMn9ZYmpDg" aggregation="composite" association="_AQMFMCkAEfGMNMn9ZYmpDg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Extension" xmi:id="_A7azgCkAEfGMNMn9ZYmpDg" name="E_Occurance_Class1" memberEnd="_A7bakCkAEfGMNMn9ZYmpDg _A7bakSkAEfGMNMn9ZYmpDg">
+    <ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="_A7bakCkAEfGMNMn9ZYmpDg" name="extension_Occurance" type="_2kL58Cj_EfGMNMn9ZYmpDg" aggregation="composite" association="_A7azgCkAEfGMNMn9ZYmpDg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Stereotype" xmi:id="_vu-OQCkCEfGODKHAOqQWuA" name="Node">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_010MQCkCEfGODKHAOqQWuA" name="base_Class" association="_01yXECkCEfGODKHAOqQWuA">
+      <type xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Class"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_010MQSkCEfGODKHAOqQWuA"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Stereotype" xmi:id="_wMCkwCkCEfGODKHAOqQWuA" name="Node_NoneSuperior">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_1hXDoCkCEfGODKHAOqQWuA" name="base_Class" association="_1hWckCkCEfGODKHAOqQWuA">
+      <type xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Class"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1hXDoSkCEfGODKHAOqQWuA"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Stereotype" xmi:id="_wuwQQCkCEfGODKHAOqQWuA" name="Node_Superior">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_2QbwISkCEfGODKHAOqQWuA" name="base_Class" association="_2QbJECkCEfGODKHAOqQWuA">
+      <type xmi:type="uml:Class" href="pathmap://UML_METAMODELS/UML.metamodel.uml#Class"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_2QbwIikCEfGODKHAOqQWuA"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Extension" xmi:id="_01yXECkCEfGODKHAOqQWuA" name="E_Node_Class1" memberEnd="_01zlMCkCEfGODKHAOqQWuA _010MQCkCEfGODKHAOqQWuA">
+    <ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="_01zlMCkCEfGODKHAOqQWuA" name="extension_Node" type="_vu-OQCkCEfGODKHAOqQWuA" aggregation="composite" association="_01yXECkCEfGODKHAOqQWuA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Extension" xmi:id="_1hWckCkCEfGODKHAOqQWuA" name="E_Node_NoneSuperior_Class1" memberEnd="_1hWckSkCEfGODKHAOqQWuA _1hXDoCkCEfGODKHAOqQWuA">
+    <ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="_1hWckSkCEfGODKHAOqQWuA" name="extension_Node_NoneSuperior" type="_wMCkwCkCEfGODKHAOqQWuA" aggregation="composite" association="_1hWckCkCEfGODKHAOqQWuA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Extension" xmi:id="_2QbJECkCEfGODKHAOqQWuA" name="E_Node_Superior_Class1" memberEnd="_2QbwICkCEfGODKHAOqQWuA _2QbwISkCEfGODKHAOqQWuA">
+    <ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="_2QbwICkCEfGODKHAOqQWuA" name="extension_Node_Superior" type="_wuwQQCkCEfGODKHAOqQWuA" aggregation="composite" association="_2QbJECkCEfGODKHAOqQWuA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Enumeration" xmi:id="_mYJbID4yEfGaz5_sq8Pv8Q" name="ReqType">
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_4hBFAD4yEfGaz5_sq8Pv8Q" name="NoneFunctional"/>
+    <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_5ccygD4yEfGaz5_sq8Pv8Q" name="Functional"/>
+  </packagedElement>
+  <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_U_-tgB4JEfGBdLUhSsdLcg">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_U_-tgR4JEfGBdLUhSsdLcg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+      <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/uml2/5.0.0/UML/Profile/Standard#/"/>
+    </eAnnotations>
+    <appliedProfile xmi:type="uml:Profile" href="pathmap://UML_PROFILES/Standard.profile.uml#_0"/>
+  </profileApplication>
+</uml:Profile>

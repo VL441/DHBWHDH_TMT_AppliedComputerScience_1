@@ -1,0 +1,98 @@
+#!groovy
+
+pipeline {
+    agent any
+    environment {
+        VERSION = sh(script: 'cat version.txt | xargs', returnStdout: true).trim()
+        PROJECT_NAME = sh(script: 'basename "$PWD"', returnStdout: true)
+    }
+    stages {
+        stage('Initialization') {
+            steps {
+                script {
+//                     sh 'scripts/pipeline.sh --init' // sets up VERSION and PROJECT_NAME env variables but those will be lost on subshell termination
+                    echo "Building XXX version ${VERSION}, build ${BUILD_NUMBER} (commit ${GIT_COMMIT} on branch ${GIT_BRANCH})"                    
+                    buildName "v${VERSION}-build.${BUILD_NUMBER}"
+                }
+            }
+        }
+        stage('BuildTestDeliver') {
+            matrix {
+                agent any
+                axes {
+                    axis {
+                        name 'BUILD_TYPE'
+                        values 'debug', 'release'
+                    }
+                    axis {
+                        name 'PLATFORM'
+                        values 'linux', 'windows'
+                    }
+                }
+                stages {
+                    stage('Buildsystem generation') {
+                        // generates compile_commands.json required for static analysis
+                        steps {
+                            sh 'scripts/pipeline.sh --platform ${PLATFORM} --build-type ${BUILD_TYPE} --qt-host-path /home/jenkins/qt_install_linux/ --qt-target-path /home/jenkins/qt_install_${PLATFORM}/ configure'
+                        }
+                    }
+                    stage('Static code analysis') {
+                        steps {
+                            sh 'scripts/pipeline.sh --platform ${PLATFORM} --build-type ${BUILD_TYPE} analyze'
+                        }
+                    }
+                    stage('Build') {
+                        steps {
+                            sh 'scripts/pipeline.sh --platform ${PLATFORM} --build-type ${BUILD_TYPE} build'
+                        }
+                    }
+                    stage('Sanity check') {
+                        steps {
+                            catchError(buildResult: 'UNSTABLE', stageResult: 'FAILURE') {
+                                sh 'scripts/pipeline.sh --platform ${PLATFORM} --build-type ${BUILD_TYPE} sanity'
+                            }
+                        }
+                    }
+                    stage('Unit tests and coverage') {
+                        steps {
+                            catchError(buildResult: 'UNSTABLE', stageResult: 'FAILURE') {
+                                sh 'scripts/pipeline.sh --platform ${PLATFORM} --build-type ${BUILD_TYPE} test_units'
+                            }
+                        }
+                    }
+                    stage('Robot Framework tests') {
+                        steps {
+                            catchError(buildResult: 'UNSTABLE', stageResult: 'FAILURE') {
+                                sh 'scripts/pipeline.sh --platform ${PLATFORM} --build-type ${BUILD_TYPE} test_robot'
+
+                                // Publish results to robot framework jenkins plugin
+                                robot(outputPath: ".",
+//                                     passThreshold: 90.0,
+//                                     unstableThreshold: 70.0,
+                                    disableArchiveOutput: true,
+                                    outputFileName: "tests/robot/output/output.xml",
+                                    logFileName: 'tests/robot/output/log.html',
+                                    reportFileName: 'tests/robot/output/report.html',
+                                    countSkippedTests: true,    // Optional, defaults to false
+//                                     otherFiles: 'screenshot-*.png'
+                                )
+                            }
+                        }
+                    }
+                    stage('Packaging') {
+                        steps {
+                            sh 'scripts/pipeline.sh --platform ${PLATFORM} --build-type ${BUILD_TYPE} package'
+                            archiveArtifacts artifacts: '*.tar.gz', fingerprint: true, onlyIfSuccessful: true
+                        }
+                    }
+                }
+                post {
+                    cleanup {
+                        sh 'scripts/pipeline.sh --platform ${PLATFORM} --build-type ${BUILD_TYPE} --clean'
+                        cleanWs()
+                    }
+                }
+            }
+        }
+    }
+}

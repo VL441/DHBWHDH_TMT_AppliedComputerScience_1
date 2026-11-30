@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_DqO-IJo9EfCAndCjDJzwkg" name="Elements">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_DtcDIJo9EfCAndCjDJzwkg">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Package" xmi:id="_JP7bUJo9EfCAndCjDJzwkg" name="Class_Object">
+    <packagedElement xmi:type="uml:Class" xmi:id="_Q5ZuIJo9EfCAndCjDJzwkg" name="Buch">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_T9_rEJo-EfCAndCjDJzwkg" name="ISBN" visibility="private"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_nUxH8Jo9EfCAndCjDJzwkg" name="GetISBN"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_832ukJpAEfCAndCjDJzwkg" name="Bibliothek">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_UBe8kppBEfCAndCjDJzwkg" name="buch" type="_Q5ZuIJo9EfCAndCjDJzwkg" association="_UBeVgJpBEfCAndCjDJzwkg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ZiBM8JpBEfCAndCjDJzwkg" name="LiteralInteger1" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ZiBM8ZpBEfCAndCjDJzwkg" name="LiteralUnlimitedNatural1" value="*"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_UBeVgJpBEfCAndCjDJzwkg" memberEnd="_UBe8kppBEfCAndCjDJzwkg _UBfjoZpBEfCAndCjDJzwkg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UBe8kJpBEfCAndCjDJzwkg" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_UBe8kZpBEfCAndCjDJzwkg" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_UBfjoZpBEfCAndCjDJzwkg" name="bibliothek" type="_832ukJpAEfCAndCjDJzwkg" association="_UBeVgJpBEfCAndCjDJzwkg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_bhgtkJpDEfCAndCjDJzwkg" name="Objects">
+      <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_k9NBYJpCEfCAndCjDJzwkg" name=" Library" classifier="_832ukJpAEfCAndCjDJzwkg">
+        <slot xmi:type="uml:Slot" xmi:id="_hlawwJpDEfCAndCjDJzwkg" definingFeature="_UBe8kppBEfCAndCjDJzwkg">
+          <value xmi:type="uml:InstanceValue" xmi:id="_hlawwZpDEfCAndCjDJzwkg" name="InstanceValue0" type="_Q5ZuIJo9EfCAndCjDJzwkg" instance="_Xp4cEJpAEfCAndCjDJzwkg"/>
+        </slot>
+      </packagedElement>
+      <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_Xp4cEJpAEfCAndCjDJzwkg" name=" Book" classifier="_Q5ZuIJo9EfCAndCjDJzwkg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_gQlEwJpDEfCAndCjDJzwkg" name="InstanceSpecification5" classifier="_UBeVgJpBEfCAndCjDJzwkg">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_hlaJsJpDEfCAndCjDJzwkg" source="InstanceEnd" references="_Xp4cEJpAEfCAndCjDJzwkg _k9NBYJpCEfCAndCjDJzwkg"/>
+      <slot xmi:type="uml:Slot" xmi:id="_hlawwppDEfCAndCjDJzwkg" definingFeature="_UBfjoZpBEfCAndCjDJzwkg">
+        <value xmi:type="uml:InstanceValue" xmi:id="_hlaww5pDEfCAndCjDJzwkg" name="InstanceValue0" type="_832ukJpAEfCAndCjDJzwkg" instance="_k9NBYJpCEfCAndCjDJzwkg"/>
+      </slot>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>

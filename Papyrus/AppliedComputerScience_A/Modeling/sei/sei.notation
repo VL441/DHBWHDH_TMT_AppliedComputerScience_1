@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_6yROAB4JEfGBdLUhSsdLcg" type="PapyrusUMLClassDiagram" name="Class Diagram" measurementUnit="Pixel">
+  <children xmi:type="notation:Shape" xmi:id="_1CteUCRYEfGjcpBTU_5ahQ" type="Class_Shape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_1CteUiRYEfGjcpBTU_5ahQ" type="Class_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_1CteUyRYEfGjcpBTU_5ahQ" type="Class_FloatingNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_1CteVCRYEfGjcpBTU_5ahQ" y="15"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_1CteVSRYEfGjcpBTU_5ahQ" type="Class_AttributeCompartment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_1CteViRYEfGjcpBTU_5ahQ"/>
+      <styles xmi:type="notation:SortingStyle" xmi:id="_1CteVyRYEfGjcpBTU_5ahQ"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_1CteWCRYEfGjcpBTU_5ahQ"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1CteWSRYEfGjcpBTU_5ahQ"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_1CteWiRYEfGjcpBTU_5ahQ" type="Class_OperationCompartment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_1CteWyRYEfGjcpBTU_5ahQ"/>
+      <styles xmi:type="notation:SortingStyle" xmi:id="_1CteXCRYEfGjcpBTU_5ahQ"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_1CteXSRYEfGjcpBTU_5ahQ"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1CteXiRYEfGjcpBTU_5ahQ"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_1CteXyRYEfGjcpBTU_5ahQ" type="Class_NestedClassifierCompartment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_1CteYCRYEfGjcpBTU_5ahQ"/>
+      <styles xmi:type="notation:SortingStyle" xmi:id="_1CteYSRYEfGjcpBTU_5ahQ"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_1CteYiRYEfGjcpBTU_5ahQ"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1CteYyRYEfGjcpBTU_5ahQ"/>
+    </children>
+    <element xmi:type="uml:Class" href="sei.uml#_1CsQMCRYEfGjcpBTU_5ahQ"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1CteUSRYEfGjcpBTU_5ahQ" x="280" y="120" width="221" height="101"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_3y341CRYEfGjcpBTU_5ahQ" type="StereotypeComment">
+    <styles xmi:type="notation:TitleStyle" xmi:id="_3y341SRYEfGjcpBTU_5ahQ"/>
+    <styles xmi:type="notation:EObjectValueStyle" xmi:id="_3y341yRYEfGjcpBTU_5ahQ" name="BASE_ELEMENT">
+      <eObjectValue xmi:type="uml:Class" href="sei.uml#_1CsQMCRYEfGjcpBTU_5ahQ"/>
+    </styles>
+    <element xsi:nil="true"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_3y341iRYEfGjcpBTU_5ahQ" x="480" y="120"/>
+  </children>
+  <styles xmi:type="notation:StringValueStyle" xmi:id="_6yROAR4JEfGBdLUhSsdLcg" name="diagram_compatibility_version" stringValue="1.4.0"/>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_6yROAh4JEfGBdLUhSsdLcg"/>
+  <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_6yROAx4JEfGBdLUhSsdLcg" diagramKindId="org.eclipse.papyrus.uml.diagram.class">
+    <owner xmi:type="uml:Model" href="sei.uml#_6vtCMB4JEfGBdLUhSsdLcg"/>
+  </styles>
+  <element xmi:type="uml:Model" href="sei.uml#_6vtCMB4JEfGBdLUhSsdLcg"/>
+  <edges xmi:type="notation:Connector" xmi:id="_3y342CRYEfGjcpBTU_5ahQ" type="StereotypeCommentLink" source="_1CteUCRYEfGjcpBTU_5ahQ" target="_3y341CRYEfGjcpBTU_5ahQ">
+    <styles xmi:type="notation:FontStyle" xmi:id="_3y342SRYEfGjcpBTU_5ahQ"/>
+    <styles xmi:type="notation:EObjectValueStyle" xmi:id="_3y343SRYEfGjcpBTU_5ahQ" name="BASE_ELEMENT">
+      <eObjectValue xmi:type="uml:Class" href="sei.uml#_1CsQMCRYEfGjcpBTU_5ahQ"/>
+    </styles>
+    <element xsi:nil="true"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_3y342iRYEfGjcpBTU_5ahQ" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_3y342yRYEfGjcpBTU_5ahQ"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_3y343CRYEfGjcpBTU_5ahQ"/>
+  </edges>
+</notation:Diagram>

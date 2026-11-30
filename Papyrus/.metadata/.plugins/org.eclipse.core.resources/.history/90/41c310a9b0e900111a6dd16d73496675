@@ -1,0 +1,30 @@
+/* First CPP program.
+ *
+ */
+
+// header file includes
+#include <iostream>
+
+// namespace handling
+using namespace std;
+
+/*
+ * Main entry function of application
+ */
+int main() {
+
+	int applicationQuitId = 0;
+	int userInput;
+
+	cout << "Compute a^2 for a =? ";
+    cin >> userInput;
+
+   	// computation
+   	int b = userInput * userInput; 	// b = a^2
+
+   	// output a^2
+   	std::cout << userInput << "^2 = " << b << "\n";
+
+	// application end with numerical indication
+	return applicationQuitId;
+}

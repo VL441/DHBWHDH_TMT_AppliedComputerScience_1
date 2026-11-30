@@ -1,0 +1,21 @@
+cmake_minimum_required(VERSION 3.10)
+project(ads-boost VERSION 0.1 DESCRIPTION "Decoder for ADS-B")
+set (CMAKE_CXX_STANDARD 20)
+
+add_library(ads_boost STATIC
+src/adsb_message.cpp
+src/contact.cpp
+src/webserver.cpp
+src/sdr_handler.cpp
+src/demodulator.cpp)
+
+add_dependencies(ads_boost )
+target_compile_options(ads_boost PUBLIC -g -Wall -pedantic)
+target_link_directories(ads_boost PUBLIC ./src /usr/local/lib)
+
+
+add_executable(ads-boost ./src/ads-boost.cpp)
+target_compile_options(ads-boost PUBLIC -g -Wall -pedantic)
+target_link_libraries(ads-boost PUBLIC ads_boost z rtlsdr m pthread stdc++ ${USOCKETS_OBJECT_FILES}
+)
+

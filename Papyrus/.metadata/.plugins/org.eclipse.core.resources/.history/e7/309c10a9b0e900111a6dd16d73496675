@@ -1,0 +1,67 @@
+#include <boost/smart_ptr/shared_ptr.hpp>
+#include <iostream>
+#include <memory>
+#include "adsb_message.h"
+#include <vector>
+#include <array>
+#include <condition_variable>
+#include <mutex>
+#include <thread>
+
+
+
+#define BUFFER_LEN 16 * 16384
+#define BUFFER_OVERLAP 480
+
+struct SharedBuffer {
+	std::array<unsigned char, BUFFER_LEN + BUFFER_OVERLAP> data;
+	std::mutex mutex;
+	std::condition_variable data_ready;
+	bool has_data = false;
+	bool has_more = true;
+	size_t len = BUFFER_LEN + BUFFER_OVERLAP;
+};
+
+
+#ifdef GTEST
+#include "gtest/gtest.h"
+
+int main(int argc, char **argv)
+{
+    std::cout << "******* TESTs *******" << std::endl;
+    ::testing::InitGoogleTest(&argc, argv);
+    RUN_ALL_TESTS();
+    std::cout << std::endl;
+
+    return 0;
+}
+#else
+int main()
+{
+	std::vector<ADSBMessage> decoded_messages;
+	std::array<uint8_t, 14> messages;
+	SharedBuffer buffer;
+
+	std::unique_lock<std::mutex> lock{ buffer.mutex };
+	//buffer.data_ready.wait(lock, [&buffer] { return buffer.has_data; });
+
+	std::array<unsigned char, 14> message = { 0x8d, 0x46, 0x1e, 0x21, 0xea,
+											   0x46, 0x68, 0x60, 0x01, 0x7f,
+											   0x88, 0x43, 0xb3, 0x77 };
+
+	ADSBMessage msg = ADSBMessage(message);
+
+	decoded_messages.push_back(msg);
+
+
+		for (auto& msg : decoded_messages) {
+			std::cout << "==============================================="
+				<< std::endl;
+			msg.PrintMessage();
+			// }
+		}
+
+
+	return 0;
+}
+#endif
