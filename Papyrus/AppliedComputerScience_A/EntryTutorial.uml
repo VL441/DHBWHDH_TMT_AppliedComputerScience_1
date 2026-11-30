@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_QCN0QOzkEfGbrdgn6xycfw" name="EntryTutorial">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_QLnA0OzkEfGbrdgn6xycfw">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Package" xmi:id="_WPRzcOzkEfGbrdgn6xycfw" name="_00_Vision"/>
+  <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_QLbaoOzkEfGbrdgn6xycfw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_QLcBsOzkEfGbrdgn6xycfw" source="PapyrusVersion">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QLcBsezkEfGbrdgn6xycfw" key="Version" value="0.0.1"/>
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QLcBsuzkEfGbrdgn6xycfw" key="Comment" value=""/>
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QLcBs-zkEfGbrdgn6xycfw" key="Copyright" value="CEA LIST - Initial API and Implementation&#xD;&#xA;"/>
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QLcBtOzkEfGbrdgn6xycfw" key="Date" value="2012-12-07"/>
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QLcBtezkEfGbrdgn6xycfw" key="Author" value=""/>
+    </eAnnotations>
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_QLbaoezkEfGbrdgn6xycfw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+      <references xmi:type="ecore:EPackage" href="pathmap://PAPYRUS_INTERNAL_PROFILES/PapyrusInternal.profile.uml#_eijPgUBcEeKj6r7ThQagKA"/>
+    </eAnnotations>
+    <appliedProfile xmi:type="uml:Profile" href="pathmap://PAPYRUS_INTERNAL_PROFILES/PapyrusInternal.profile.uml#_dL4lkPXAEeGSQON-DQ-5eg"/>
+  </profileApplication>
+  <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_QLcBtuzkEfGbrdgn6xycfw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_QLdP0OzkEfGbrdgn6xycfw" source="PapyrusVersion">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QLdP0ezkEfGbrdgn6xycfw" key="Version" value="0.0.20"/>
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QLdP0uzkEfGbrdgn6xycfw" key="Comment" value=""/>
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QLdP0-zkEfGbrdgn6xycfw" key="Copyright" value=""/>
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QLdP1OzkEfGbrdgn6xycfw" key="Date" value="2026-04-22"/>
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QLdP1ezkEfGbrdgn6xycfw" key="Author" value="vl"/>
+    </eAnnotations>
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_QLcowOzkEfGbrdgn6xycfw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+      <references xmi:type="ecore:EPackage" href="/AppliedComputerScience_A/Modeling/org.dhbw.course.sei.uml.profile/sei.profile.uml#_VmLdUD4zEfGaz5_sq8Pv8Q"/>
+    </eAnnotations>
+    <appliedProfile xmi:type="uml:Profile" href="/AppliedComputerScience_A/Modeling/org.dhbw.course.sei.uml.profile/sei.profile.uml#_U_SJ8B4JEfGBdLUhSsdLcg"/>
+  </profileApplication>
+</uml:Model>

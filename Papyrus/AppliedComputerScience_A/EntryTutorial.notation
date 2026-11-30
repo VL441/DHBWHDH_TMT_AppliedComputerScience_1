@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_dY5hgOzkEfGbrdgn6xycfw" type="UseCase" name="ET_UC01_Install" measurementUnit="Pixel">
+  <styles xmi:type="notation:StringValueStyle" xmi:id="_dY5hgezkEfGbrdgn6xycfw" name="diagram_compatibility_version" stringValue="1.4.0"/>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_dY5hguzkEfGbrdgn6xycfw"/>
+  <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_dY5hg-zkEfGbrdgn6xycfw" diagramKindId="org.eclipse.papyrus.uml.diagram.useCase">
+    <owner xmi:type="uml:Package" href="EntryTutorial.uml#_WPRzcOzkEfGbrdgn6xycfw"/>
+  </styles>
+  <element xmi:type="uml:Package" href="EntryTutorial.uml#_WPRzcOzkEfGbrdgn6xycfw"/>
+</notation:Diagram>
