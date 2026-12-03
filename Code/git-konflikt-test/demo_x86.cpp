@@ -14,9 +14,9 @@ int main(int argc, char** argv) {
 	printf("Arg count: %d \n", argc);
 	printf("Arg pointer: %s \n", *argv);
 
-    // for (int i = 0; i < argc; argv++, i++) {
-    // for (int i = 0; *argv != 0; argv++, i++) {
-    for (int i = 0; *argv != 0; argv++, i++) {
+    // * int variant: for (int i = 0; i < argc; argv++, i++) {
+    // * ptr variant: for (int i = 0; *argv != 0; argv++, i++) {
+    for (int i = 0; xxxxxxx ; argv++, i++) {
             printf("Arg %d = <%s> \n", i, *argv);
     }
 
