@@ -16,7 +16,7 @@ int main(int argc, char** argv) {
 
     // for (int i = 0; i < argc; argv++, i++) {
     // for (int i = 0; *argv != 0; argv++, i++) {
-    for (int i = 0; i< argc; argv++, i++) {
+    for (int i = 0; *argv != 0; argv++, i++) {
             printf("Arg %d = <%s> \n", i, *argv);
     }
 
