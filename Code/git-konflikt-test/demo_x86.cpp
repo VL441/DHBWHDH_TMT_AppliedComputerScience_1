@@ -16,7 +16,7 @@ int main(int argc, char** argv) {
 
     // * int variant: for (int i = 0; i < argc; argv++, i++) {
     // * ptr variant: for (int i = 0; *argv != 0; argv++, i++) {
-    for (int i = 0; *argv != 0  ; argv++, i++) {
+    for (int i = 0; i < argc ; argv++, i++) {
             printf("Arg %d = <%s> \n", i, *argv);
     }
 

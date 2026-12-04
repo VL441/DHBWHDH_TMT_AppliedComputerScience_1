@@ -3,7 +3,11 @@
   <packageImport xmi:type="uml:PackageImport" xmi:id="_QLnA0OzkEfGbrdgn6xycfw">
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
-  <packagedElement xmi:type="uml:Package" xmi:id="_WPRzcOzkEfGbrdgn6xycfw" name="_00_Vision"/>
+  <packagedElement xmi:type="uml:Package" xmi:id="_WPRzcOzkEfGbrdgn6xycfw" name="_00_Vision">
+    <packagedElement xmi:type="uml:Actor" xmi:id="_AGLMEPAKEfGrS_QecIqfYA" name="Actor1"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_As6b8PAKEfGrS_QecIqfYA" name="UseCase2"/>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_BKkoUPAKEfGrS_QecIqfYA" name="Actor3"/>
+  </packagedElement>
   <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_QLbaoOzkEfGbrdgn6xycfw">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_QLcBsOzkEfGbrdgn6xycfw" source="PapyrusVersion">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QLcBsezkEfGbrdgn6xycfw" key="Version" value="0.0.1"/>
