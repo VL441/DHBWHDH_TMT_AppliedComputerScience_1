@@ -19,29 +19,55 @@
 #include <string>
 
 
-
+/*
+ * Class to decode ADS-B messages and extract the callsign
+ */
 class ADSBMessage {
-
 public:
 
-	// -- attributes --
-	std::array<unsigned char, 14> message;
-	std::string callsign = "";
-	std::chrono::system_clock::time_point timestamp;
+	// -- Attributes --
+	std::array<unsigned char, 14> message;  // received ADS-B message
+	std::chrono::system_clock::time_point timestamp; // timestamp of when the message was received
+	std::string callsign = ""; // decoded callsign from the message
 
 	// -- Constrructor --
    ADSBMessage(std::array<unsigned char, 14> message) {
-
+	   printf("Create object \n");
 	   timestamp = std::chrono::system_clock::now();
 	  this->init(message, timestamp);
   }
 
-	//  -- operations --
+   // -- Destructor --
+   ~ADSBMessage() {
+	   printf("Remove object \n");
+  }
+
+	//  -- Class operations --
 
    void init(std::array<unsigned char, 14> message,
             std::chrono::system_clock::time_point timestamp) {
+	   this->message = message;
+	    callsign = decode_callsign(message);
   }
 
+   /*
+    * Method to decode ADS-B Callsign data from received message
+    *
+    * DEMO ONLY - NOT IMPLEMENTED
+    *
+    */
+   std::string decode_callsign(std::array<unsigned char, 14> message) {
+     char callsign[9];
+
+	  printf("decode_callsign() \n");
+
+     return std::string(callsign);
+   }
+
+   // --------------------------------------------------------------------------------------------------------------------------------------
+   /*
+    *  Method to print the message in hex format and the timestamp of when it was received
+    */
    void PrintMessage() {
      std::time_t time = std::chrono::system_clock::to_time_t(timestamp);
      std::cout << "0x" << this->HexString() << std::endl;
@@ -50,6 +76,9 @@ public:
                << std::endl;
    }
 
+   /*
+    * Method to convert the message to a
+    */
    std::string HexString() {
      std::stringstream hex_stream;
      for (int n = 0; n < 14; n++) {
@@ -58,24 +87,20 @@ public:
      }
      return hex_stream.str();
    }
+
 };
 
 
 int main(int argc, char** argv) {
-	printf("Arg count: %d \n", argc);
-	printf("Arg pointer: %s \n", *argv);
 
+	// Create an instance of the ADSBMessage class with a sample message
+     ADSBMessage *m1 = new ADSBMessage({0x8D,	 0x48, 0x40, 0xD6, 0x20, 0x2C, 0xC3, 0x71, 0xC3, 0x2C, 0xE0, 0x57, 0x60, 0x98} );
 
-	ADSBMessage msg({0x8D, 0xAB, 0xCD, 0xEF, 0x12, 0x34, 0x56, 0x78, 0x9A, 0xBC, 0xDE, 0xF0, 0x11, 0x22});
-	msg.PrintMessage();
+     // Print the message
+     m1->PrintMessage();
 
-	char * wp = *argv;
-    for (int i = 0; i < argc; i++) {
-        printf("Arg %d = <%s> \n", i, wp++);
-    }
-
-	// Data d = {10};
-	// printf("Data element:: %f \n", d.var1);
+     // Delete the instance of the ADSBMessage class
+     delete(m1);
 
 	return 0;
 }

@@ -45,7 +45,7 @@
     </ownedViews>
     <ownedViews xmi:type="viewpoint:DView" uid="_L72JEBsgEfGEN9bJkdRZ2Q">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.clazz/description/papyrus_class.odesign#//@ownedViewpoints[name='ClassDiagram']"/>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_VsMo0BsgEfGEN9bJkdRZ2Q" name="class_obj_dep" repPath="#_VrzAMBsgEfGEN9bJkdRZ2Q" changeId="1773757051332">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_VsMo0BsgEfGEN9bJkdRZ2Q" name="class_obj_dep" repPath="#_VrzAMBsgEfGEN9bJkdRZ2Q" changeId="1796486387675">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.clazz/description/papyrus_class.odesign#//@ownedViewpoints[name='ClassDiagram']/@ownedRepresentations[name='ClassDiagram']"/>
         <target xmi:type="uml:Model" href="Initial_A.uml#_L45iwBsgEfGEN9bJkdRZ2Q"/>
       </ownedRepresentationDescriptors>
@@ -574,16 +574,12 @@
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.clazz/description/papyrus_class.odesign#//@ownedViewpoints[name='ClassDiagram']/@ownedRepresentations[name='ClassDiagram']/@defaultLayer/@edgeMappings[name='CD_Realization']"/>
     </ownedDiagramElements>
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_3qXj8BvPEfG6Q6LFr0Nlgw" name="The package contains 2 sample objects of the type &quot;Airplane&quot;" outgoingEdges="_6WoV4BvPEfG6Q6LFr0Nlgw" width="9" height="9" resizeKind="NSEW">
-      <target xmi:type="uml:Comment" href="Initial_A.uml#_3qUgoBvPEfG6Q6LFr0Nlgw"/>
-      <semanticElements xmi:type="uml:Comment" href="Initial_A.uml#_3qUgoBvPEfG6Q6LFr0Nlgw"/>
       <ownedStyle xmi:type="diagram:Note" uid="_3qanQBvPEfG6Q6LFr0Nlgw" labelSize="9" labelAlignment="LEFT" labelPosition="node" color="255,255,204">
         <description xmi:type="style:NoteDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.clazz/description/papyrus_class.odesign#//@ownedViewpoints[name='ClassDiagram']/@ownedRepresentations[name='ClassDiagram']/@defaultLayer/@nodeMappings[name='CD_Comment']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.clazz/description/papyrus_class.odesign#//@ownedViewpoints[name='ClassDiagram']/@ownedRepresentations[name='ClassDiagram']/@defaultLayer/@nodeMappings[name='CD_Comment']"/>
     </ownedDiagramElements>
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_G-tQsBvQEfG6Q6LFr0Nlgw" name="This class represents an airplane as be seen in ADS-B environment." outgoingEdges="_I1fMIBvQEfG6Q6LFr0Nlgw" width="9" height="9" resizeKind="NSEW">
-      <target xmi:type="uml:Comment" href="Initial_A.uml#_G-spoBvQEfG6Q6LFr0Nlgw"/>
-      <semanticElements xmi:type="uml:Comment" href="Initial_A.uml#_G-spoBvQEfG6Q6LFr0Nlgw"/>
       <ownedStyle xmi:type="diagram:Note" uid="_G-t3wBvQEfG6Q6LFr0Nlgw" labelSize="9" labelAlignment="LEFT" labelPosition="node" color="255,255,204">
         <description xmi:type="style:NoteDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.clazz/description/papyrus_class.odesign#//@ownedViewpoints[name='ClassDiagram']/@ownedRepresentations[name='ClassDiagram']/@defaultLayer/@nodeMappings[name='CD_Comment']/@style"/>
       </ownedStyle>
@@ -606,7 +602,6 @@
       <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.clazz/description/papyrus_class.odesign#//@ownedViewpoints[name='ClassDiagram']/@ownedRepresentations[name='ClassDiagram']/@defaultLayer/@nodeMappings[name='CD_Comment']"/>
     </ownedDiagramElements>
     <ownedDiagramElements xmi:type="diagram:DEdge" uid="_6WoV4BvPEfG6Q6LFr0Nlgw" name="The package contains 2 sample objects of the type &quot;Airplane&quot;" sourceNode="_3qXj8BvPEfG6Q6LFr0Nlgw" targetNode="_s5BooBvMEfG6Q6LFr0Nlgw">
-      <target xmi:type="uml:Comment" href="Initial_A.uml#_3qUgoBvPEfG6Q6LFr0Nlgw"/>
       <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_AD4-MBvREfG6Q6LFr0Nlgw"/>
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_6WoV4RvPEfG6Q6LFr0Nlgw" lineStyle="dash" targetArrow="NoDecoration" strokeColor="0,0,0">
         <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.clazz/description/papyrus_class.odesign#//@ownedViewpoints[name='ClassDiagram']/@ownedRepresentations[name='ClassDiagram']/@defaultLayer/@edgeMappings[name='CD_Link']/@style"/>
@@ -615,7 +610,6 @@
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.clazz/description/papyrus_class.odesign#//@ownedViewpoints[name='ClassDiagram']/@ownedRepresentations[name='ClassDiagram']/@defaultLayer/@edgeMappings[name='CD_Link']"/>
     </ownedDiagramElements>
     <ownedDiagramElements xmi:type="diagram:DEdge" uid="_I1fMIBvQEfG6Q6LFr0Nlgw" name="This class represents an airplane as be seen in ADS-B environment." sourceNode="_G-tQsBvQEfG6Q6LFr0Nlgw" targetNode="_aZHD4BsgEfGEN9bJkdRZ2Q">
-      <target xmi:type="uml:Comment" href="Initial_A.uml#_G-spoBvQEfG6Q6LFr0Nlgw"/>
       <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_BnTRsBvREfG6Q6LFr0Nlgw"/>
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_I1fzMBvQEfG6Q6LFr0Nlgw" lineStyle="dash" targetArrow="NoDecoration" strokeColor="0,0,0">
         <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.clazz/description/papyrus_class.odesign#//@ownedViewpoints[name='ClassDiagram']/@ownedRepresentations[name='ClassDiagram']/@defaultLayer/@edgeMappings[name='CD_Link']/@style"/>

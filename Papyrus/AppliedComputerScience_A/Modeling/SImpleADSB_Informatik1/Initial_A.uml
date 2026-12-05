@@ -938,12 +938,6 @@ be provided as binary executable</body>
     </packagedElement>
     <packagedElement xmi:type="uml:Dependency" xmi:id="_D0Ta0DgXEfGr0pJZO5UdpA" name="Requires" client="_CSwIgDgXEfGr0pJZO5UdpA" supplier="_CypJgDgXEfGr0pJZO5UdpA"/>
     <packagedElement xmi:type="uml:Package" xmi:id="_Yj2u4OzIEfG3Sbnc8iRnuw" name="_95_Elements">
-      <ownedComment xmi:type="uml:Comment" xmi:id="_3qUgoBvPEfG6Q6LFr0Nlgw" annotatedElement="_s5AagBvMEfG6Q6LFr0Nlgw">
-        <body>The package contains 2 sample objects of the type &quot;Airplane&quot;</body>
-      </ownedComment>
-      <ownedComment xmi:type="uml:Comment" xmi:id="_G-spoBvQEfG6Q6LFr0Nlgw" annotatedElement="_aYf_4BsgEfGEN9bJkdRZ2Q">
-        <body>This class represents an airplane as be seen in ADS-B environment.</body>
-      </ownedComment>
       <packagedElement xmi:type="uml:Usage" xmi:id="_U28MsB1NEfGtdsCyHSdM_w" client="_d0r_EB0yEfGtdsCyHSdM_w" supplier="_46CMAB1DEfGtdsCyHSdM_w"/>
       <packagedElement xmi:type="uml:Association" xmi:id="_Ia9zAB0zEfGtdsCyHSdM_w" memberEnd="_Ia_oMB0zEfGtdsCyHSdM_w _Ia_oMx0zEfGtdsCyHSdM_w">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Ia_BIB0zEfGtdsCyHSdM_w" source="org.eclipse.papyrus">
@@ -1182,7 +1176,30 @@ Abstract - Occurance&#xD;
         </ownedEnd>
       </packagedElement>
       <packagedElement xmi:type="uml:Class" xmi:id="_WJe7ADgaEfGr0pJZO5UdpA" name="Employee"/>
-      <packagedElement xmi:type="uml:Package" xmi:id="_VLD7IPAKEfGrS_QecIqfYA" name="_01_Basics"/>
+      <packagedElement xmi:type="uml:Package" xmi:id="_VLD7IPAKEfGrS_QecIqfYA" name="_01_Basics">
+        <packagedElement xmi:type="uml:Class" xmi:id="_WIQrgPDAEfGmvpo5aRXTPg" name="ADSBMessage">
+          <ownedComment xmi:type="uml:Comment" xmi:id="_JeGQkPDBEfGmvpo5aRXTPg" annotatedElement="_WIQrgPDAEfGmvpo5aRXTPg">
+            <body>Class to decode ADS-B messages and extract the callsign</body>
+          </ownedComment>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="_xiGKcPDAEfGmvpo5aRXTPg" name="message"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="_09ZMoPDAEfGmvpo5aRXTPg" name="timestamp"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="_1UuHgPDAEfGmvpo5aRXTPg" name="callsign"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="_eeVloPDAEfGmvpo5aRXTPg" name="init"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="_i653kPDAEfGmvpo5aRXTPg" name="decode_callsign"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="_ly-Q4PDAEfGmvpo5aRXTPg" name="PrintMessage"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="_mOo5MPDAEfGmvpo5aRXTPg" name="HexString"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:InstanceSpecification" xmi:id="_wCnicPDFEfGmvpo5aRXTPg" name="m1" classifier="_WIQrgPDAEfGmvpo5aRXTPg">
+          <slot xmi:type="uml:Slot" xmi:id="_DyjQwPDGEfGmvpo5aRXTPg" definingFeature="_09ZMoPDAEfGmvpo5aRXTPg"/>
+          <slot xmi:type="uml:Slot" xmi:id="_PkxhoPDGEfGmvpo5aRXTPg" definingFeature="_1UuHgPDAEfGmvpo5aRXTPg">
+            <value xmi:type="uml:LiteralString" xmi:id="_ctrRkPDGEfGmvpo5aRXTPg" name="LiteralString1" value="KLM1037_"/>
+          </slot>
+          <slot xmi:type="uml:Slot" xmi:id="_V8GaoPDHEfGmvpo5aRXTPg" definingFeature="_xiGKcPDAEfGmvpo5aRXTPg">
+            <value xmi:type="uml:LiteralString" xmi:id="_eMp7kPDHEfGmvpo5aRXTPg" name="LiteralString1" value="0x8D,&#x9; 0x48, 0x40, 0xD6, 0x20, 0x2C, 0xC3, 0x71, 0xC3, 0x2C, 0xE0, 0x57, 0x60, 0x98"/>
+          </slot>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="_P1IcYPDHEfGmvpo5aRXTPg" name="Instanciate" client="_wCnicPDFEfGmvpo5aRXTPg" supplier="_WIQrgPDAEfGmvpo5aRXTPg"/>
+      </packagedElement>
     </packagedElement>
     <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_Ha97QB4HEfGBdLUhSsdLcg">
       <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Ha-iUB4HEfGBdLUhSsdLcg" source="http://www.eclipse.org/uml2/2.0.0/UML">
